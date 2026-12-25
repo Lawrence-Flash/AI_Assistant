@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T11:30:56.968435+00:00",
+  "generated_at": "2026-12-25T11:34:03.297656+00:00",
   "mode": "live",
   "formula": {
     "id": "smb-sa-v1",
@@ -18,13 +18,13 @@
     }
   },
   "counts": {
-    "catalog_cves": 2114,
+    "catalog_cves": 2108,
     "brief_items": 48,
     "brief_cves": 40,
     "brief_news": 8,
     "kev": 1867,
-    "nvd": 251,
-    "epss": 214
+    "nvd": 243,
+    "epss": 230
   },
   "warnings": [],
   "sources": [
@@ -75,7 +75,7 @@
       "in_kev": true,
       "ransomware": "Unknown",
       "epss": 0.01739,
-      "epss_percentile": 0.79053,
+      "epss_percentile": 0.79076,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 64.5,
@@ -124,577 +124,6 @@
         {
           "vendor": "mitel",
           "product": "micollab"
-        }
-      ]
-    },
-    {
-      "id": "CVE-2026-133146",
-      "kind": "cve",
-      "cve_id": "CVE-2026-133146",
-      "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-      "vendor": "Ping Identity",
-      "product": "PingAM",
-      "published": "2026-12-17T16:18:20.400",
-      "kev_date_added": "2026-12-17",
-      "description": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
-      "cvss": 9.5,
-      "cvss_version": "4.0",
-      "severity": "CRITICAL",
-      "in_kev": true,
-      "ransomware": "Unknown",
-      "epss": 0.02874,
-      "epss_percentile": 0.87618,
-      "smb_matches": [],
-      "formula_id": "smb-sa-v1",
-      "score": 63.6,
-      "score_components": {
-        "cvss": 38.0,
-        "kev": 25.0,
-        "epss": 0.6,
-        "smb": 0.0
-      },
-      "reasons": [
-        "CVSS 9.5 (4.0, CRITICAL) contributes 38.0 of 40.",
-        "Listed in the CISA Known Exploited Vulnerabilities catalog (added 2026-12-17), so that part contributes 25.0 of 25.",
-        "EPSS 0.03 means FIRST estimates about a 3% probability of exploitation activity in the next 30 days, percentile 0.88. That contributes 0.6 of 20. It is a forecast, not a statement that you will be attacked.",
-        "Does not match the small-business software list, so that part contributes 0 of 15.",
-        "Total 63.6 out of 100."
-      ],
-      "summary": "CVE-2026-133146 is a critical vulnerability in Ping Identity PingAM. Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The US CISA catalog lists it as already exploited. That catalog is written for US federal agencies. It is still a strong sign the bug is being used in real attacks, including against smaller organisations. It does not match the small-business software list, so a typical shop or office may not run it.",
-      "what_to_do": "If you use Ping Identity PingAM, apply the vendor update. CISA lists this as already exploited. If you do not use it, you can skip this item.",
-      "summary_engine": "rules-v1",
-      "references": [
-        {
-          "label": "responsible-disclosure@pingidentity.com",
-          "url": "https://product-downloads.pingidentity.com/browse/am/all/productId:am"
-        },
-        {
-          "label": "responsible-disclosure@pingidentity.com",
-          "url": "https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments"
-        },
-        {
-          "label": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133146"
-        },
-        {
-          "label": "CISA advisories",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "label": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
-        }
-      ],
-      "version_ranges": [
-        {
-          "vendor": "pingidentity",
-          "product": "pingam",
-          "version": "*",
-          "start_including": "7.0.0",
-          "start_excluding": null,
-          "end_including": "7.0.2",
-          "end_excluding": null
-        },
-        {
-          "vendor": "pingidentity",
-          "product": "pingam",
-          "version": "*",
-          "start_including": "7.1.0",
-          "start_excluding": null,
-          "end_including": "7.1.4",
-          "end_excluding": null
-        },
-        {
-          "vendor": "pingidentity",
-          "product": "pingam",
-          "version": "*",
-          "start_including": "7.2.0",
-          "start_excluding": null,
-          "end_including": "7.2.2",
-          "end_excluding": null
-        },
-        {
-          "vendor": "pingidentity",
-          "product": "pingam",
-          "version": "*",
-          "start_including": "7.3.0",
-          "start_excluding": null,
-          "end_including": "7.3.3",
-          "end_excluding": null
-        },
-        {
-          "vendor": "pingidentity",
-          "product": "pingam",
-          "version": "*",
-          "start_including": "7.4.0",
-          "start_excluding": null,
-          "end_including": "7.4.2",
-          "end_excluding": null
-        },
-        {
-          "vendor": "pingidentity",
-          "product": "pingam",
-          "version": "*",
-          "start_including": "7.5.0",
-          "start_excluding": null,
-          "end_including": "7.5.3",
-          "end_excluding": null
-        },
-        {
-          "vendor": "pingidentity",
-          "product": "pingam",
-          "version": "*",
-          "start_including": "8.0.0",
-          "start_excluding": null,
-          "end_including": "8.0.2",
-          "end_excluding": null
-        },
-        {
-          "vendor": "pingidentity",
-          "product": "pingam",
-          "version": "8.1.0",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "pingidentity",
-          "product": "pingam",
-          "version": "8.1.1",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        }
-      ],
-      "aliases": [
-        {
-          "vendor": "pingidentity",
-          "product": "pingam"
-        }
-      ]
-    },
-    {
-      "id": "CVE-2026-138442",
-      "kind": "cve",
-      "cve_id": "CVE-2026-138442",
-      "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
-      "vendor": "ServiceNow",
-      "product": "ServiceNow AI Platform",
-      "published": "2026-12-17T20:18:10.357",
-      "kev_date_added": "2026-12-22",
-      "description": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
-      "cvss": 9.3,
-      "cvss_version": "4.0",
-      "severity": "CRITICAL",
-      "in_kev": true,
-      "ransomware": "Unknown",
-      "epss": 0.02836,
-      "epss_percentile": 0.87443,
-      "smb_matches": [],
-      "formula_id": "smb-sa-v1",
-      "score": 62.8,
-      "score_components": {
-        "cvss": 37.2,
-        "kev": 25.0,
-        "epss": 0.6,
-        "smb": 0.0
-      },
-      "reasons": [
-        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
-        "Listed in the CISA Known Exploited Vulnerabilities catalog (added 2026-12-22), so that part contributes 25.0 of 25.",
-        "EPSS 0.03 means FIRST estimates about a 3% probability of exploitation activity in the next 30 days, percentile 0.87. That contributes 0.6 of 20. It is a forecast, not a statement that you will be attacked.",
-        "Does not match the small-business software list, so that part contributes 0 of 15.",
-        "Total 62.8 out of 100."
-      ],
-      "summary": "CVE-2026-138442 is a critical vulnerability in ServiceNow AI Platform. ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance. The US CISA catalog lists it as already exploited. That catalog is written for US federal agencies. It is still a strong sign the bug is being used in real attacks, including against smaller organisations. It does not match the small-business software list, so a typical shop or office may not run it.",
-      "what_to_do": "If you use ServiceNow AI Platform, apply the vendor update. CISA lists this as already exploited. If you do not use it, you can skip this item.",
-      "summary_engine": "rules-v1",
-      "references": [
-        {
-          "label": "psirt@servicenow.com",
-          "url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
-        },
-        {
-          "label": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-138442"
-        },
-        {
-          "label": "CISA advisories",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "label": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
-        }
-      ],
-      "version_ranges": [
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        },
-        {
-          "vendor": "servicenow",
-          "product": "servicenow",
-          "version": "australia",
-          "start_including": null,
-          "start_excluding": null,
-          "end_including": null,
-          "end_excluding": null
-        }
-      ],
-      "aliases": [
-        {
-          "vendor": "servicenow",
-          "product": "servicenow"
         }
       ]
     },
@@ -755,23 +184,23 @@
       "severity": "HIGH",
       "in_kev": true,
       "ransomware": "Unknown",
-      "epss": 0.00457,
-      "epss_percentile": 0.41259,
+      "epss": 0.00868,
+      "epss_percentile": 0.60734,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
-      "score": 57.5,
+      "score": 57.6,
       "score_components": {
         "cvss": 32.4,
         "kev": 25.0,
-        "epss": 0.1,
+        "epss": 0.2,
         "smb": 0.0
       },
       "reasons": [
         "CVSS 8.1 (3.1, HIGH) contributes 32.4 of 40.",
         "Listed in the CISA Known Exploited Vulnerabilities catalog (added 2026-12-23), so that part contributes 25.0 of 25.",
-        "EPSS 0.00 means FIRST estimates about a 0% probability of exploitation activity in the next 30 days, percentile 0.41. That contributes 0.1 of 20. It is a forecast, not a statement that you will be attacked.",
+        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.61. That contributes 0.2 of 20. It is a forecast, not a statement that you will be attacked.",
         "Does not match the small-business software list, so that part contributes 0 of 15.",
-        "Total 57.5 out of 100."
+        "Total 57.6 out of 100."
       ],
       "summary": "CVE-2026-156442 is a high vulnerability in Quantum CatDV. Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network. The US CISA catalog lists it as already exploited. That catalog is written for US federal agencies. It is still a strong sign the bug is being used in real attacks, including against smaller organisations. It does not match the small-business software list, so a typical shop or office may not run it.",
       "what_to_do": "If you use Quantum CatDV, apply the vendor update. CISA lists this as already exploited. If you do not use it, you can skip this item.",
@@ -869,25 +298,25 @@
       "severity": null,
       "in_kev": true,
       "ransomware": "Unknown",
-      "epss": 0.75921,
-      "epss_percentile": 0.99544,
+      "epss": 0.71915,
+      "epss_percentile": 0.99451,
       "smb_matches": [
         "Fortinet"
       ],
       "formula_id": "smb-sa-v1",
-      "score": 55.2,
+      "score": 54.4,
       "score_components": {
         "cvss": 0.0,
         "kev": 25.0,
-        "epss": 15.2,
+        "epss": 14.4,
         "smb": 15.0
       },
       "reasons": [
         "No CVSS score was published, so that part contributes 0 of 40.",
         "Listed in the CISA Known Exploited Vulnerabilities catalog (added 2026-12-16), so that part contributes 25.0 of 25.",
-        "EPSS 0.76 means FIRST estimates about a 76% probability of exploitation activity in the next 30 days, percentile 1.00. That contributes 15.2 of 20. It is a forecast, not a statement that you will be attacked.",
+        "EPSS 0.72 means FIRST estimates about a 72% probability of exploitation activity in the next 30 days, percentile 0.99. That contributes 14.4 of 20. It is a forecast, not a statement that you will be attacked.",
         "Matches the small-business software list: Fortinet. That contributes 15.0 of 15.",
-        "Total 55.2 out of 100."
+        "Total 54.4 out of 100."
       ],
       "summary": "CVE-2026-142383 is a unspecified vulnerability in Fortinet FortiWeb. Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator. The US CISA catalog lists it as already exploited. That catalog is written for US federal agencies. It is still a strong sign the bug is being used in real attacks, including against smaller organisations. It matches software this briefing watches for small businesses: Fortinet.",
       "what_to_do": "If you use Fortinet FortiWeb, install the vendor update this week. Until it is patched, keep it off the public internet if you can. Ask your IT person to confirm the version afterwards. If you do not use it, you can skip this item.",
@@ -912,7 +341,7 @@
       "in_kev": true,
       "ransomware": "Unknown",
       "epss": 0.30282,
-      "epss_percentile": 0.98315,
+      "epss_percentile": 0.98317,
       "smb_matches": [
         "Microsoft 365 / Exchange"
       ],
@@ -935,53 +364,6 @@
       "what_to_do": "If you use Microsoft Exchange Server, install the vendor update this week. Until it is patched, keep it off the public internet if you can. Ask your IT person to confirm the version afterwards. If you do not use it, you can skip this item.",
       "summary_engine": "rules-v1",
       "references": [],
-      "version_ranges": [],
-      "aliases": []
-    },
-    {
-      "id": "CVE-2026-139928",
-      "kind": "cve",
-      "cve_id": "CVE-2026-139928",
-      "title": "Insufficient verification of data authenticity in Microsoft Exchange Online allows an unauthorized attacker to perform spoofing over a netw…",
-      "vendor": "",
-      "product": "",
-      "published": "2026-12-17T23:20:38.683",
-      "kev_date_added": "",
-      "description": "Insufficient verification of data authenticity in Microsoft Exchange Online allows an unauthorized attacker to perform spoofing over a network.",
-      "cvss": 7.5,
-      "cvss_version": "3.1",
-      "severity": "HIGH",
-      "in_kev": false,
-      "ransomware": "Unknown",
-      "epss": 0.00585,
-      "epss_percentile": 0.49588,
-      "smb_matches": [
-        "Microsoft 365 / Exchange"
-      ],
-      "formula_id": "smb-sa-v1",
-      "score": 45.1,
-      "score_components": {
-        "cvss": 30.0,
-        "kev": 0.0,
-        "epss": 0.1,
-        "smb": 15.0
-      },
-      "reasons": [
-        "CVSS 7.5 (3.1, HIGH) contributes 30.0 of 40.",
-        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.50. That contributes 0.1 of 20. It is a forecast, not a statement that you will be attacked.",
-        "Matches the small-business software list: Microsoft 365 / Exchange. That contributes 15.0 of 15.",
-        "Total 45.1 out of 100."
-      ],
-      "summary": "CVE-2026-139928 is a high vulnerability in the affected software. Insufficient verification of data authenticity in Microsoft Exchange Online allows an unauthorized attacker to perform spoofing over a network. It matches software this briefing watches for small businesses: Microsoft 365 / Exchange.",
-      "what_to_do": "Check whether you run the affected software. If you do, install the vendor update and confirm the version. If you do not run it, no action is needed for this item.",
-      "summary_engine": "rules-v1",
-      "references": [
-        {
-          "label": "secure@microsoft.com",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139928"
-        }
-      ],
       "version_ranges": [],
       "aliases": []
     },
@@ -1146,46 +528,6 @@
       "aliases": []
     },
     {
-      "id": "CVE-2026-123903",
-      "kind": "cve",
-      "cve_id": "CVE-2026-123903",
-      "title": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-      "vendor": "Broadcom",
-      "product": "VMware vCenter Server",
-      "published": "2026-12-15",
-      "kev_date_added": "2026-12-15",
-      "description": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
-      "cvss": null,
-      "cvss_version": null,
-      "severity": null,
-      "in_kev": true,
-      "ransomware": "Unknown",
-      "epss": 0.86046,
-      "epss_percentile": 0.99737,
-      "smb_matches": [],
-      "formula_id": "smb-sa-v1",
-      "score": 42.2,
-      "score_components": {
-        "cvss": 0.0,
-        "kev": 25.0,
-        "epss": 17.2,
-        "smb": 0.0
-      },
-      "reasons": [
-        "No CVSS score was published, so that part contributes 0 of 40.",
-        "Listed in the CISA Known Exploited Vulnerabilities catalog (added 2026-12-15), so that part contributes 25.0 of 25.",
-        "EPSS 0.86 means FIRST estimates about a 86% probability of exploitation activity in the next 30 days, percentile 1.00. That contributes 17.2 of 20. It is a forecast, not a statement that you will be attacked.",
-        "Does not match the small-business software list, so that part contributes 0 of 15.",
-        "Total 42.2 out of 100."
-      ],
-      "summary": "CVE-2026-123903 is a unspecified vulnerability in Broadcom VMware vCenter Server. Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). The US CISA catalog lists it as already exploited. That catalog is written for US federal agencies. It is still a strong sign the bug is being used in real attacks, including against smaller organisations. It does not match the small-business software list, so a typical shop or office may not run it.",
-      "what_to_do": "If you use Broadcom VMware vCenter Server, apply the vendor update. CISA lists this as already exploited. If you do not use it, you can skip this item.",
-      "summary_engine": "rules-v1",
-      "references": [],
-      "version_ranges": [],
-      "aliases": []
-    },
-    {
       "id": "CVE-2026-147577",
       "kind": "cve",
       "cve_id": "CVE-2026-147577",
@@ -1201,7 +543,7 @@
       "in_kev": true,
       "ransomware": "Unknown",
       "epss": 0.10608,
-      "epss_percentile": 0.96033,
+      "epss_percentile": 0.96038,
       "smb_matches": [
         "Fortinet"
       ],
@@ -1228,6 +570,46 @@
       "aliases": []
     },
     {
+      "id": "CVE-2026-123903",
+      "kind": "cve",
+      "cve_id": "CVE-2026-123903",
+      "title": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+      "vendor": "Broadcom",
+      "product": "VMware vCenter Server",
+      "published": "2026-12-15",
+      "kev_date_added": "2026-12-15",
+      "description": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
+      "cvss": null,
+      "cvss_version": null,
+      "severity": null,
+      "in_kev": true,
+      "ransomware": "Unknown",
+      "epss": 0.83586,
+      "epss_percentile": 0.99694,
+      "smb_matches": [],
+      "formula_id": "smb-sa-v1",
+      "score": 41.7,
+      "score_components": {
+        "cvss": 0.0,
+        "kev": 25.0,
+        "epss": 16.7,
+        "smb": 0.0
+      },
+      "reasons": [
+        "No CVSS score was published, so that part contributes 0 of 40.",
+        "Listed in the CISA Known Exploited Vulnerabilities catalog (added 2026-12-15), so that part contributes 25.0 of 25.",
+        "EPSS 0.84 means FIRST estimates about a 84% probability of exploitation activity in the next 30 days, percentile 1.00. That contributes 16.7 of 20. It is a forecast, not a statement that you will be attacked.",
+        "Does not match the small-business software list, so that part contributes 0 of 15.",
+        "Total 41.7 out of 100."
+      ],
+      "summary": "CVE-2026-123903 is a unspecified vulnerability in Broadcom VMware vCenter Server. Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). The US CISA catalog lists it as already exploited. That catalog is written for US federal agencies. It is still a strong sign the bug is being used in real attacks, including against smaller organisations. It does not match the small-business software list, so a typical shop or office may not run it.",
+      "what_to_do": "If you use Broadcom VMware vCenter Server, apply the vendor update. CISA lists this as already exploited. If you do not use it, you can skip this item.",
+      "summary_engine": "rules-v1",
+      "references": [],
+      "version_ranges": [],
+      "aliases": []
+    },
+    {
       "id": "CVE-2026-159152",
       "kind": "cve",
       "cve_id": "CVE-2026-159152",
@@ -1242,23 +624,23 @@
       "severity": "CRITICAL",
       "in_kev": false,
       "ransomware": "Unknown",
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0087,
+      "epss_percentile": 0.60793,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
-      "score": 40.0,
+      "score": 40.2,
       "score_components": {
         "cvss": 40.0,
         "kev": 0.0,
-        "epss": 0.0,
+        "epss": 0.2,
         "smb": 0.0
       },
       "reasons": [
         "CVSS 10.0 (4.0, CRITICAL) contributes 40.0 of 40.",
         "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "No EPSS score was available for this entry, so that part contributes 0 of 20.",
+        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.61. That contributes 0.2 of 20. It is a forecast, not a statement that you will be attacked.",
         "Does not match the small-business software list, so that part contributes 0 of 15.",
-        "Total 40.0 out of 100."
+        "Total 40.2 out of 100."
       ],
       "summary": "CVE-2026-159152 is a critical vulnerability in the affected software. facileManager before 6.0.11 contains a missing authentication vulnerability in the client-installer branch of admin-servers.php that allows unauthenticated attackers to retrieve stored ssh_* options. It does not match the small-business software list, so a typical shop or office may not run it.",
       "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
@@ -1289,6 +671,112 @@
       "aliases": []
     },
     {
+      "id": "CVE-2026-159443",
+      "kind": "cve",
+      "cve_id": "CVE-2026-159443",
+      "title": "facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenticated attackers to inject SQL through POST parame…",
+      "vendor": "",
+      "product": "",
+      "published": "2026-12-24T14:19:41.143",
+      "kev_date_added": "",
+      "description": "facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenticated attackers to inject SQL through POST parameter names in admin-servers.php client registration. Attackers can use the default account key with addserial and update_from_client to read password hashes and SSH private keys via buildconf.php and activate unapproved servers.",
+      "cvss": 10.0,
+      "cvss_version": "4.0",
+      "severity": "CRITICAL",
+      "in_kev": false,
+      "ransomware": "Unknown",
+      "epss": null,
+      "epss_percentile": null,
+      "smb_matches": [],
+      "formula_id": "smb-sa-v1",
+      "score": 40.0,
+      "score_components": {
+        "cvss": 40.0,
+        "kev": 0.0,
+        "epss": 0.0,
+        "smb": 0.0
+      },
+      "reasons": [
+        "CVSS 10.0 (4.0, CRITICAL) contributes 40.0 of 40.",
+        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
+        "No EPSS score was available for this entry, so that part contributes 0 of 20.",
+        "Does not match the small-business software list, so that part contributes 0 of 15.",
+        "Total 40.0 out of 100."
+      ],
+      "summary": "CVE-2026-159443 is a critical vulnerability in the affected software. facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenticated attackers to inject SQL through POST parameter names in admin-servers.php client registration. It does not match the small-business software list, so a typical shop or office may not run it.",
+      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
+      "summary_engine": "rules-v1",
+      "references": [
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://cwasecurity.com/research/facilemanager-ghsa-5qxh-hgqp-268p/"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/facileManager/facileManager/blob/v6.0.10-complete/server/fm-modules/facileManager/pages/admin-servers.php#L25-L63"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/facileManager/facileManager/blob/v6.0.10-complete/server/fm-modules/fmDNS/classes/class_servers.php#L275-L311"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/facileManager/facileManager/commit/57e43f91ce3bd6d29495e61176c72c9887f1ea6d"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/facileManager/facileManager/releases/tag/v6.0.11-complete"
+        }
+      ],
+      "version_ranges": [],
+      "aliases": []
+    },
+    {
+      "id": "CVE-2026-125615",
+      "kind": "cve",
+      "cve_id": "CVE-2026-125615",
+      "title": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "published": "2026-12-23",
+      "kev_date_added": "2026-12-23",
+      "description": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "cvss": null,
+      "cvss_version": null,
+      "severity": null,
+      "in_kev": true,
+      "ransomware": "Unknown",
+      "epss": 0.74634,
+      "epss_percentile": 0.99518,
+      "smb_matches": [],
+      "formula_id": "smb-sa-v1",
+      "score": 39.9,
+      "score_components": {
+        "cvss": 0.0,
+        "kev": 25.0,
+        "epss": 14.9,
+        "smb": 0.0
+      },
+      "reasons": [
+        "No CVSS score was published, so that part contributes 0 of 40.",
+        "Listed in the CISA Known Exploited Vulnerabilities catalog (added 2026-12-23), so that part contributes 25.0 of 25.",
+        "EPSS 0.75 means FIRST estimates about a 75% probability of exploitation activity in the next 30 days, percentile 1.00. That contributes 14.9 of 20. It is a forecast, not a statement that you will be attacked.",
+        "Does not match the small-business software list, so that part contributes 0 of 15.",
+        "Total 39.9 out of 100."
+      ],
+      "summary": "CVE-2026-125615 is a unspecified vulnerability in Six Apart Movable Type. Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request. The US CISA catalog lists it as already exploited. That catalog is written for US federal agencies. It is still a strong sign the bug is being used in real attacks, including against smaller organisations. It does not match the small-business software list, so a typical shop or office may not run it.",
+      "what_to_do": "If you use Six Apart Movable Type, apply the vendor update. CISA lists this as already exploited. If you do not use it, you can skip this item.",
+      "summary_engine": "rules-v1",
+      "references": [
+        {
+          "label": "CISA advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "version_ranges": [],
+      "aliases": []
+    },
+    {
       "id": "CVE-2026-120705",
       "kind": "cve",
       "cve_id": "CVE-2026-120705",
@@ -1304,7 +792,7 @@
       "in_kev": true,
       "ransomware": "Unknown",
       "epss": 0.71814,
-      "epss_percentile": 0.99449,
+      "epss_percentile": 0.9945,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 39.4,
@@ -1344,7 +832,7 @@
       "in_kev": true,
       "ransomware": "Unknown",
       "epss": 0.685,
-      "epss_percentile": 0.99363,
+      "epss_percentile": 0.99364,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 38.7,
@@ -1384,7 +872,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.02375,
-      "epss_percentile": 0.8483,
+      "epss_percentile": 0.84847,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 38.1,
@@ -1445,7 +933,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.04195,
-      "epss_percentile": 0.91483,
+      "epss_percentile": 0.91493,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 38.0,
@@ -1491,6 +979,59 @@
       "aliases": []
     },
     {
+      "id": "CVE-2026-155818",
+      "kind": "cve",
+      "cve_id": "CVE-2026-155818",
+      "title": "Zbtlink WG3526 firmware 26.08.08 and Zbtlink Z8103AX firmware 26.08.06 contain an unauthenticated OS command injection in the set_wifi_clie…",
+      "vendor": "",
+      "product": "",
+      "published": "2026-12-23T19:18:10.250",
+      "kev_date_added": "",
+      "description": "Zbtlink WG3526 firmware 26.08.08 and Zbtlink Z8103AX firmware 26.08.06 contain an unauthenticated OS command injection in the set_wifi_client operation of the /cgi-bin/webapi CGI interface. The handler inserts the request's macaddr parameter into an awk program without sanitization while handling a request that fails access token validation, so a crafted macaddr value that injects an awk system() call is executed before the access token error is returned. A remote unauthenticated attacker can s…",
+      "cvss": 9.3,
+      "cvss_version": "4.0",
+      "severity": "CRITICAL",
+      "in_kev": false,
+      "ransomware": "Unknown",
+      "epss": 0.03274,
+      "epss_percentile": 0.89138,
+      "smb_matches": [],
+      "formula_id": "smb-sa-v1",
+      "score": 37.9,
+      "score_components": {
+        "cvss": 37.2,
+        "kev": 0.0,
+        "epss": 0.7,
+        "smb": 0.0
+      },
+      "reasons": [
+        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
+        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
+        "EPSS 0.03 means FIRST estimates about a 3% probability of exploitation activity in the next 30 days, percentile 0.89. That contributes 0.7 of 20. It is a forecast, not a statement that you will be attacked.",
+        "Does not match the small-business software list, so that part contributes 0 of 15.",
+        "Total 37.9 out of 100."
+      ],
+      "summary": "CVE-2026-155818 is a critical vulnerability in the affected software. Zbtlink WG3526 firmware 26.08.08 and Zbtlink Z8103AX firmware 26.08.06 contain an unauthenticated OS command injection in the set_wifi_client operation of the /cgi-bin/webapi CGI interface. It does not match the small-business software list, so a typical shop or office may not run it.",
+      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
+      "summary_engine": "rules-v1",
+      "references": [
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://www.vulncheck.com/advisories/zbtlink-wg3526-and-z8103ax-webapi-set-wifi-client-unauthenticated-command-injection"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://www.zbtlink.com/products/wg3526-smart-wifi-wireless-router-4g-dual-band-gigabit-long-range-router-with-sim-card"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://www.zbtlink.com/products/z8103ax-outdoor-2975mbps-wifi-6-waterproof-router"
+        }
+      ],
+      "version_ranges": [],
+      "aliases": []
+    },
+    {
       "id": "CVE-2026-156256",
       "kind": "cve",
       "cve_id": "CVE-2026-156256",
@@ -1506,7 +1047,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.03204,
-      "epss_percentile": 0.88873,
+      "epss_percentile": 0.88886,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.8,
@@ -1552,63 +1093,6 @@
       "aliases": []
     },
     {
-      "id": "CVE-2026-158298",
-      "kind": "cve",
-      "cve_id": "CVE-2026-158298",
-      "title": "ovos-tts-plugin-cotovia before 0.5.1a1 contains an OS command injection vulnerability in CotoviaTTSPlugin.get_tts() that interpolates the t…",
-      "vendor": "",
-      "product": "",
-      "published": "2026-12-22T23:18:41.493",
-      "kev_date_added": "",
-      "description": "ovos-tts-plugin-cotovia before 0.5.1a1 contains an OS command injection vulnerability in CotoviaTTSPlugin.get_tts() that interpolates the text to synthesize into a shell command run with subprocess.call(shell=True). Attackers who control spoken text, such as unauthenticated ovos-tts-server clients, can include $() or backtick command substitution to execute commands as the TTS process user.",
-      "cvss": 9.3,
-      "cvss_version": "4.0",
-      "severity": "CRITICAL",
-      "in_kev": false,
-      "ransomware": "Unknown",
-      "epss": 0.03037,
-      "epss_percentile": 0.88273,
-      "smb_matches": [],
-      "formula_id": "smb-sa-v1",
-      "score": 37.8,
-      "score_components": {
-        "cvss": 37.2,
-        "kev": 0.0,
-        "epss": 0.6,
-        "smb": 0.0
-      },
-      "reasons": [
-        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
-        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "EPSS 0.03 means FIRST estimates about a 3% probability of exploitation activity in the next 30 days, percentile 0.88. That contributes 0.6 of 20. It is a forecast, not a statement that you will be attacked.",
-        "Does not match the small-business software list, so that part contributes 0 of 15.",
-        "Total 37.8 out of 100."
-      ],
-      "summary": "CVE-2026-158298 is a critical vulnerability in the affected software. ovos-tts-plugin-cotovia before 0.5.1a1 contains an OS command injection vulnerability in CotoviaTTSPlugin.get_tts() that interpolates the text to synthesize into a shell command run with subprocess.call(shell=True). It does not match the small-business software list, so a typical shop or office may not run it.",
-      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
-      "summary_engine": "rules-v1",
-      "references": [
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/OpenVoiceOS/ovos-tts-plugin-cotovia/blob/0.4.3/ovos_tts_plugin_cotovia/__init__.py#L54-L84"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/OpenVoiceOS/ovos-tts-plugin-cotovia/commit/eb0416a4e51eea9f70ada052fe7c44cafcb612d5"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/OpenVoiceOS/ovos-tts-plugin-cotovia/issues/39"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://www.vulncheck.com/advisories/ovos-tts-plugin-cotovia-before-0.5-1a1-os-command-injection-via-get-tts"
-        }
-      ],
-      "version_ranges": [],
-      "aliases": []
-    },
-    {
       "id": "CVE-2026-156530",
       "kind": "cve",
       "cve_id": "CVE-2026-156530",
@@ -1624,7 +1108,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.00703,
-      "epss_percentile": 0.5513,
+      "epss_percentile": 0.55172,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.7,
@@ -1658,22 +1142,83 @@
       "aliases": []
     },
     {
-      "id": "CVE-2022-51036",
+      "id": "CVE-2026-157897",
       "kind": "cve",
-      "cve_id": "CVE-2022-51036",
-      "title": "Landray OA contains an unauthenticated remote code execution vulnerability in the /data/sys-common/treexml.tmpl endpoint. The endpoint acce…",
+      "cve_id": "CVE-2026-157897",
+      "title": "SeaDoc sdoc-server through 3.0.11 contains a prototype pollution vulnerability in applyOperations() that allows authenticated users or edit…",
       "vendor": "",
       "product": "",
-      "published": "2026-12-17T19:17:48.820",
+      "published": "2026-12-22T16:24:08.600",
       "kev_date_added": "",
-      "description": "Landray OA contains an unauthenticated remote code execution vulnerability in the /data/sys-common/treexml.tmpl endpoint. The endpoint accepts an s_bean parameter that selects a server-side bean without requiring authentication. When s_bean is set to ruleFormulaValidate, the script parameter is evaluated as Java code by the formula validation engine. Unauthenticated remote attackers can submit a crafted POST request to execute arbitrary Java code and operating system commands with the privilege…",
+      "description": "SeaDoc sdoc-server through 3.0.11 contains a prototype pollution vulnerability in applyOperations() that allows authenticated users or edit-enabled share link holders to write Object.prototype keys via crafted slate operations. Attackers can send set_node and insert_node operations with __proto__ paths to bypass auth checks, inject SQL through the MySQL connection, and execute OS commands via Seahub pickle deserialization.",
+      "cvss": 9.4,
+      "cvss_version": "4.0",
+      "severity": "CRITICAL",
+      "in_kev": false,
+      "ransomware": "Unknown",
+      "epss": 0.00509,
+      "epss_percentile": 0.45027,
+      "smb_matches": [],
+      "formula_id": "smb-sa-v1",
+      "score": 37.7,
+      "score_components": {
+        "cvss": 37.6,
+        "kev": 0.0,
+        "epss": 0.1,
+        "smb": 0.0
+      },
+      "reasons": [
+        "CVSS 9.4 (4.0, CRITICAL) contributes 37.6 of 40.",
+        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
+        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.45. That contributes 0.1 of 20. It is a forecast, not a statement that you will be attacked.",
+        "Does not match the small-business software list, so that part contributes 0 of 15.",
+        "Total 37.7 out of 100."
+      ],
+      "summary": "CVE-2026-157897 is a critical vulnerability in the affected software. SeaDoc sdoc-server through 3.0.11 contains a prototype pollution vulnerability in applyOperations() that allows authenticated users or edit-enabled share link holders to write Object.prototype keys via crafted slate operations. It does not match the small-business software list, so a typical shop or office may not run it.",
+      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
+      "summary_engine": "rules-v1",
+      "references": [
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/haiwen/sdoc-server/blob/v3.0.11/src/middleware/auth.js#L24-L50"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/haiwen/sdoc-server/blob/v3.0.11/src/modules/sdoc/utils/slate-utils.js#L74-L109"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/haiwen/sdoc-server/commit/864c159b6a17431afcbaea3d290acde691a66f35"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/haiwen/sdoc-server/pull/204"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/haiwen/sdoc-server/pull/205"
+        }
+      ],
+      "version_ranges": [],
+      "aliases": []
+    },
+    {
+      "id": "CVE-2026-158539",
+      "kind": "cve",
+      "cve_id": "CVE-2026-158539",
+      "title": "A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/sbin/goahead. Such manipulation…",
+      "vendor": "",
+      "product": "",
+      "published": "2026-12-23T17:18:15.987",
+      "kev_date_added": "",
+      "description": "A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/sbin/goahead. Such manipulation of the argument sessionid leads to missing authentication. The attack may be launched remotely. The exploit has been disclosed to the public and may be used.",
       "cvss": 9.3,
       "cvss_version": "4.0",
       "severity": "CRITICAL",
       "in_kev": false,
       "ransomware": "Unknown",
-      "epss": 0.01878,
-      "epss_percentile": 0.80665,
+      "epss": 0.0179,
+      "epss_percentile": 0.79682,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.6,
@@ -1686,51 +1231,214 @@
       "reasons": [
         "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
         "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "EPSS 0.02 means FIRST estimates about a 2% probability of exploitation activity in the next 30 days, percentile 0.81. That contributes 0.4 of 20. It is a forecast, not a statement that you will be attacked.",
+        "EPSS 0.02 means FIRST estimates about a 2% probability of exploitation activity in the next 30 days, percentile 0.80. That contributes 0.4 of 20. It is a forecast, not a statement that you will be attacked.",
         "Does not match the small-business software list, so that part contributes 0 of 15.",
         "Total 37.6 out of 100."
       ],
-      "summary": "CVE-2022-51036 is a critical vulnerability in the affected software. Landray OA contains an unauthenticated remote code execution vulnerability in the /data/sys-common/treexml.tmpl endpoint. It does not match the small-business software list, so a typical shop or office may not run it.",
+      "summary": "CVE-2026-158539 is a critical vulnerability in the affected software. A vulnerability has been found in D-Link DIR-823X 250416. It does not match the small-business software list, so a typical shop or office may not run it.",
       "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
       "summary_engine": "rules-v1",
       "references": [
         {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/projectdiscovery/nuclei-templates/blob/be847910f632b6231774b2c010950cf5e15cdde6/http/vulnerabilities/landray/landray-oa-treexml-rce.yaml"
+          "label": "cna@vuldb.com",
+          "url": "https://github.com/limou89/vul/blob/main/D-Link_DIR-823X_backup_settings.sh_restore_settings.cgi_upgrade_firmware.cgi_Authentication_Bypass.md"
         },
         {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/tangxiaofeng7/Landray-OA-Treexml-Rce"
+          "label": "cna@vuldb.com",
+          "url": "https://vuldb.com/cve/CVE-2026-158539"
         },
         {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://www.landray.com.cn/"
+          "label": "cna@vuldb.com",
+          "url": "https://vuldb.com/submit/1144095"
         },
         {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://www.vulncheck.com/advisories/landray-oa-unauthenticated-remote-code-execution-via-treexml-tmpl"
+          "label": "cna@vuldb.com",
+          "url": "https://vuldb.com/vuln/464265"
+        },
+        {
+          "label": "cna@vuldb.com",
+          "url": "https://vuldb.com/vuln/464265/cti"
         }
       ],
       "version_ranges": [],
       "aliases": []
     },
     {
-      "id": "CVE-2026-154827",
+      "id": "CVE-2026-159562",
       "kind": "cve",
-      "cve_id": "CVE-2026-154827",
-      "title": "Monoscope before 0.6.32 contains an SQL injection vulnerability in the unauthenticated GET /chart_data_shot endpoint that allows remote att…",
+      "cve_id": "CVE-2026-159562",
+      "title": "Argo CD 1.8.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 lets the repo-server, and the commit-server when the Source Hydrat…",
       "vendor": "",
       "product": "",
-      "published": "2026-12-17T15:26:04.833",
+      "published": "2026-12-24T21:18:05.800",
       "kev_date_added": "",
-      "description": "Monoscope before 0.6.32 contains an SQL injection vulnerability in the unauthenticated GET /chart_data_shot endpoint that allows remote attackers to run arbitrary SQL via the query_sql parameter. Attackers can supply crafted SQL that executes unparameterized without project_id scoping to read logs, spans, metrics, and other data of every tenant.",
+      "description": "Argo CD 1.8.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 lets the repo-server, and the commit-server when the Source Hydrator is enabled, follow committed symbolic links into their clone's .git directory because the symlink check does not reject links into .git. An attacker who can push to a tracked repository can symlink kustomization.yaml, the Helm dependency marker, or hydrated output files into .git to overwrite HEAD, so a committed Git configuration runs arbitrary commands…",
+      "cvss": 9.4,
+      "cvss_version": "4.0",
+      "severity": "CRITICAL",
+      "in_kev": false,
+      "ransomware": "Unknown",
+      "epss": null,
+      "epss_percentile": null,
+      "smb_matches": [],
+      "formula_id": "smb-sa-v1",
+      "score": 37.6,
+      "score_components": {
+        "cvss": 37.6,
+        "kev": 0.0,
+        "epss": 0.0,
+        "smb": 0.0
+      },
+      "reasons": [
+        "CVSS 9.4 (4.0, CRITICAL) contributes 37.6 of 40.",
+        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
+        "No EPSS score was available for this entry, so that part contributes 0 of 20.",
+        "Does not match the small-business software list, so that part contributes 0 of 15.",
+        "Total 37.6 out of 100."
+      ],
+      "summary": "CVE-2026-159562 is a critical vulnerability in the affected software. Argo CD 1.8.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 lets the repo-server, and the commit-server when the Source Hydrator is enabled, follow committed symbolic links into their clone's .git directory because the symlink check does not reject links into .git. It does not match the small-business software list, so a typical shop or office may not run it.",
+      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
+      "summary_engine": "rules-v1",
+      "references": [
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/argoproj/argo-cd/security/advisories/GHSA-32j2-vqvw-hj3m"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://www.vulncheck.com/advisories/argo-cd-1.8.0-before-3.4.19-3.5.0-before-3.5.13-and-3.6.0-before-3.6.7-rce-via-symlinks-into-git"
+        }
+      ],
+      "version_ranges": [],
+      "aliases": []
+    },
+    {
+      "id": "CVE-2026-159564",
+      "kind": "cve",
+      "cve_id": "CVE-2026-159564",
+      "title": "Argo CD from 2.1.0 before 3.4.19, 3.5.13, and 3.6.7 contains an argument injection vulnerability that allows authenticated users with appli…",
+      "vendor": "",
+      "product": "",
+      "published": "2026-12-24T21:18:05.987",
+      "kev_date_added": "",
+      "description": "Argo CD from 2.1.0 before 3.4.19, 3.5.13, and 3.6.7 contains an argument injection vulnerability that allows authenticated users with applications,get permission to execute commands in repo-server via a Kustomize helmCharts releaseName. Attackers can upload a Kustomization through GetManifestsWithFiles setting releaseName to --post-renderer=/bin/sh, piping attacker-controlled rendered YAML to the shell to expose repository contents and credentials.",
+      "cvss": 9.4,
+      "cvss_version": "4.0",
+      "severity": "CRITICAL",
+      "in_kev": false,
+      "ransomware": "Unknown",
+      "epss": null,
+      "epss_percentile": null,
+      "smb_matches": [],
+      "formula_id": "smb-sa-v1",
+      "score": 37.6,
+      "score_components": {
+        "cvss": 37.6,
+        "kev": 0.0,
+        "epss": 0.0,
+        "smb": 0.0
+      },
+      "reasons": [
+        "CVSS 9.4 (4.0, CRITICAL) contributes 37.6 of 40.",
+        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
+        "No EPSS score was available for this entry, so that part contributes 0 of 20.",
+        "Does not match the small-business software list, so that part contributes 0 of 15.",
+        "Total 37.6 out of 100."
+      ],
+      "summary": "CVE-2026-159564 is a critical vulnerability in the affected software. Argo CD from 2.1.0 before 3.4.19, 3.5.13, and 3.6.7 contains an argument injection vulnerability that allows authenticated users with applications,get permission to execute commands in repo-server via a Kustomize helmCharts releaseName. It does not match the small-business software list, so a typical shop or office may not run it.",
+      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
+      "summary_engine": "rules-v1",
+      "references": [
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/argoproj/argo-cd/security/advisories/GHSA-43vj-mr2c-f2gw"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://www.vulncheck.com/advisories/argo-cd-2.1.0-before-3.4.19-3.5.0-before-3.5.13-and-3.6.0-before-3.6.7-rce-via-kustomize-helm-releasename"
+        }
+      ],
+      "version_ranges": [],
+      "aliases": []
+    },
+    {
+      "id": "CVE-2026-159640",
+      "kind": "cve",
+      "cve_id": "CVE-2026-159640",
+      "title": "Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerability in generateApplyPatchesCommand() that allows…",
+      "vendor": "",
+      "product": "",
+      "published": "2026-12-25T03:18:14.733",
+      "kev_date_added": "",
+      "description": "Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerability in generateApplyPatchesCommand() that allows authenticated users to inject shell commands via an unsanitized patch filePath. Attackers with service create permission can store a patch via patch.create or patch.saveFileAsPatch containing command substitution or ../ sequences to execute commands or modify files outside the code directory during deployment.",
+      "cvss": 9.4,
+      "cvss_version": "4.0",
+      "severity": "CRITICAL",
+      "in_kev": false,
+      "ransomware": "Unknown",
+      "epss": null,
+      "epss_percentile": null,
+      "smb_matches": [],
+      "formula_id": "smb-sa-v1",
+      "score": 37.6,
+      "score_components": {
+        "cvss": 37.6,
+        "kev": 0.0,
+        "epss": 0.0,
+        "smb": 0.0
+      },
+      "reasons": [
+        "CVSS 9.4 (4.0, CRITICAL) contributes 37.6 of 40.",
+        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
+        "No EPSS score was available for this entry, so that part contributes 0 of 20.",
+        "Does not match the small-business software list, so that part contributes 0 of 15.",
+        "Total 37.6 out of 100."
+      ],
+      "summary": "CVE-2026-159640 is a critical vulnerability in the affected software. Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerability in generateApplyPatchesCommand() that allows authenticated users to inject shell commands via an unsanitized patch filePath. It does not match the small-business software list, so a typical shop or office may not run it.",
+      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
+      "summary_engine": "rules-v1",
+      "references": [
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/Dokploy/dokploy/blob/v0.30.6/packages/server/src/db/schema/patch.ts#L56-L63"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/Dokploy/dokploy/blob/v0.30.6/packages/server/src/services/patch.ts#L136-L176"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/Dokploy/dokploy/commit/0c424ec35de5570cce692a25cd08dd3cab7dec29"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/Dokploy/dokploy/releases/tag/v0.31.0"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/Dokploy/dokploy/security/advisories/GHSA-6hx3-6r7f-pw6w"
+        }
+      ],
+      "version_ranges": [],
+      "aliases": []
+    },
+    {
+      "id": "CVE-2026-158535",
+      "kind": "cve",
+      "cve_id": "CVE-2026-158535",
+      "title": "A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6c0_B20250827. Impacted is an unknown function of t…",
+      "vendor": "",
+      "product": "",
+      "published": "2026-12-23T14:19:43.660",
+      "kev_date_added": "",
+      "description": "A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6c0_B20250827. Impacted is an unknown function of the file cstecgi.cgi. Executing a manipulation of the argument topicurl can lead to missing authentication. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks.",
       "cvss": 9.3,
       "cvss_version": "4.0",
       "severity": "CRITICAL",
       "in_kev": false,
       "ransomware": "Unknown",
-      "epss": 0.01403,
-      "epss_percentile": 0.74148,
+      "epss": 0.01487,
+      "epss_percentile": 0.75583,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.5,
@@ -1743,55 +1451,55 @@
       "reasons": [
         "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
         "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.74. That contributes 0.3 of 20. It is a forecast, not a statement that you will be attacked.",
+        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.76. That contributes 0.3 of 20. It is a forecast, not a statement that you will be attacked.",
         "Does not match the small-business software list, so that part contributes 0 of 15.",
         "Total 37.5 out of 100."
       ],
-      "summary": "CVE-2026-154827 is a critical vulnerability in the affected software. Monoscope before 0.6.32 contains an SQL injection vulnerability in the unauthenticated GET /chart_data_shot endpoint that allows remote attackers to run arbitrary SQL via the query_sql parameter. It does not match the small-business software list, so a typical shop or office may not run it.",
+      "summary": "CVE-2026-158535 is a critical vulnerability in the affected software. A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6c0_B20250827. It does not match the small-business software list, so a typical shop or office may not run it.",
       "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
       "summary_engine": "rules-v1",
       "references": [
         {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/monoscope-tech/monoscope/blob/v0.6.31/src/Pages/Charts/Charts.hs#L184-L197"
+          "label": "cna@vuldb.com",
+          "url": "https://gist.github.com/wyxstarry/0316e3cc68609015726e905ca721296b"
         },
         {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/monoscope-tech/monoscope/blob/v0.6.31/src/Pages/Charts/Charts.hs#L568-L577"
+          "label": "cna@vuldb.com",
+          "url": "https://vuldb.com/cve/CVE-2026-158535"
         },
         {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/monoscope-tech/monoscope/blob/v0.6.31/src/Web/Routes.hs#L487"
+          "label": "cna@vuldb.com",
+          "url": "https://vuldb.com/submit/1143773"
         },
         {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/monoscope-tech/monoscope/commit/ec85b3987040dddfac8d48bed1dcbc630e4dc299"
+          "label": "cna@vuldb.com",
+          "url": "https://vuldb.com/vuln/464261"
         },
         {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/monoscope-tech/monoscope/commit/fff5b429d4019f886125c3f21fb2cf098cbfa2a1"
+          "label": "cna@vuldb.com",
+          "url": "https://vuldb.com/vuln/464261/cti"
         }
       ],
       "version_ranges": [],
       "aliases": []
     },
     {
-      "id": "CVE-2026-154860",
+      "id": "CVE-2026-158987",
       "kind": "cve",
-      "cve_id": "CVE-2026-154860",
-      "title": "A vulnerability was found in BiJetSoft BIOS Report 6.1 B20240815/7.0 B20260212. Impacted is an unknown function of the file bios/platform/c…",
+      "cve_id": "CVE-2026-158987",
+      "title": "goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() startup guard that allows unauthenticated attackers…",
       "vendor": "",
       "product": "",
-      "published": "2026-12-17T15:26:08.953",
+      "published": "2026-12-23T18:19:26.753",
       "kev_date_added": "",
-      "description": "A vulnerability was found in BiJetSoft BIOS Report 6.1 B20240815/7.0 B20260212. Impacted is an unknown function of the file bios/platform/common/f/u.class of the component Authentication Remember-Me Cookie Handler. The manipulation results in use of hard-coded cryptographic key\r . The attack may be performed from remote. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "description": "goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() startup guard that allows unauthenticated attackers to reach command execution and catcher modes when basic auth credentials are empty. Attackers can target servers configured with a -b value of ':' or empty config credentials, sending command messages over the /?ws websocket to execute commands as the goshs user.",
       "cvss": 9.3,
       "cvss_version": "4.0",
       "severity": "CRITICAL",
       "in_kev": false,
       "ransomware": "Unknown",
-      "epss": 0.01377,
-      "epss_percentile": 0.73697,
+      "epss": 0.01262,
+      "epss_percentile": 0.71373,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.5,
@@ -1804,216 +1512,33 @@
       "reasons": [
         "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
         "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.74. That contributes 0.3 of 20. It is a forecast, not a statement that you will be attacked.",
+        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.71. That contributes 0.3 of 20. It is a forecast, not a statement that you will be attacked.",
         "Does not match the small-business software list, so that part contributes 0 of 15.",
         "Total 37.5 out of 100."
       ],
-      "summary": "CVE-2026-154860 is a critical vulnerability in the affected software. A vulnerability was found in BiJetSoft BIOS Report 6.1 B20240815/7.0 B20260212. It does not match the small-business software list, so a typical shop or office may not run it.",
-      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
-      "summary_engine": "rules-v1",
-      "references": [
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://gist.github.com/king1998hw/0c2b3d92bd7ee889190b920ea0a69a38"
-        },
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://vuldb.com/cve/CVE-2026-154860"
-        },
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://vuldb.com/submit/1097239"
-        },
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://vuldb.com/vuln/460279"
-        },
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://vuldb.com/vuln/460279/cti"
-        }
-      ],
-      "version_ranges": [],
-      "aliases": []
-    },
-    {
-      "id": "CVE-2026-154719",
-      "kind": "cve",
-      "cve_id": "CVE-2026-154719",
-      "title": "@remix-run/data-table before 1.1.0 contains a sql injection vulnerability in the sql tagged-template helper that treats any object with tex…",
-      "vendor": "",
-      "product": "",
-      "published": "2026-12-17T15:25:46.013",
-      "kev_date_added": "",
-      "description": "@remix-run/data-table before 1.1.0 contains a sql injection vulnerability in the sql tagged-template helper that treats any object with text and values properties as a trusted SQL fragment. Unauthenticated attackers can send a crafted JSON request body that is interpolated into sql or passed to db.exec() to inject SQL and read, modify or delete database data.",
-      "cvss": 9.3,
-      "cvss_version": "4.0",
-      "severity": "CRITICAL",
-      "in_kev": false,
-      "ransomware": "Unknown",
-      "epss": 0.00906,
-      "epss_percentile": 0.61806,
-      "smb_matches": [],
-      "formula_id": "smb-sa-v1",
-      "score": 37.4,
-      "score_components": {
-        "cvss": 37.2,
-        "kev": 0.0,
-        "epss": 0.2,
-        "smb": 0.0
-      },
-      "reasons": [
-        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
-        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.62. That contributes 0.2 of 20. It is a forecast, not a statement that you will be attacked.",
-        "Does not match the small-business software list, so that part contributes 0 of 15.",
-        "Total 37.4 out of 100."
-      ],
-      "summary": "CVE-2026-154719 is a critical vulnerability in the affected software. @remix-run/data-table before 1.1.0 contains a sql injection vulnerability in the sql tagged-template helper that treats any object with text and values properties as a trusted SQL fragment. It does not match the small-business software list, so a typical shop or office may not run it.",
+      "summary": "CVE-2026-158987 is a critical vulnerability in the affected software. goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() startup guard that allows unauthenticated attackers to reach command execution and catcher modes when basic auth credentials are empty. It does not match the small-business software list, so a typical shop or office may not run it.",
       "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
       "summary_engine": "rules-v1",
       "references": [
         {
           "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/remix-run/remix/blob/data-table%401.0.0/packages/data-table/src/lib/sql.ts#L26-L68"
+          "url": "https://github.com/goshs-labs/goshs/blob/v2.1.8/config/config.go#L139"
         },
         {
           "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/remix-run/remix/commit/594392f9d39632b43aef74c4a850606dc2b730aa"
+          "url": "https://github.com/goshs-labs/goshs/blob/v2.1.8/httpserver/server.go#L128"
         },
         {
           "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/remix-run/remix/releases/tag/data-table%401.1.0"
+          "url": "https://github.com/goshs-labs/goshs/blob/v2.1.8/sanity/checks.go#L87-L99"
         },
         {
           "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/remix-run/remix/security/advisories/GHSA-2q5r-7ggr-9fwf"
+          "url": "https://github.com/goshs-labs/goshs/commit/73f99da3ada0533b51f9a95c2367e9d44725b1f8"
         },
         {
           "label": "disclosure@vulncheck.com",
-          "url": "https://www.vulncheck.com/advisories/remix-run-data-table-before-1.1.0-sql-injection-via-sql-tagged-template"
-        }
-      ],
-      "version_ranges": [],
-      "aliases": []
-    },
-    {
-      "id": "CVE-2026-154822",
-      "kind": "cve",
-      "cve_id": "CVE-2026-154822",
-      "title": "MintHCM before 4.3.6 contains a weak password recovery vulnerability in AuthController::resetForgetPassword() that allows unauthenticated a…",
-      "vendor": "",
-      "product": "",
-      "published": "2026-12-17T15:26:01.853",
-      "kev_date_added": "",
-      "description": "MintHCM before 4.3.6 contains a weak password recovery vulnerability in AuthController::resetForgetPassword() that allows unauthenticated attackers to reset any account password by supplying an unrelated valid token. Attackers can request a reset token for their own account, then submit it to /api/reset_forget_password with username=admin to take over administrator accounts.",
-      "cvss": 9.3,
-      "cvss_version": "4.0",
-      "severity": "CRITICAL",
-      "in_kev": false,
-      "ransomware": "Unknown",
-      "epss": 0.01111,
-      "epss_percentile": 0.67787,
-      "smb_matches": [],
-      "formula_id": "smb-sa-v1",
-      "score": 37.4,
-      "score_components": {
-        "cvss": 37.2,
-        "kev": 0.0,
-        "epss": 0.2,
-        "smb": 0.0
-      },
-      "reasons": [
-        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
-        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.68. That contributes 0.2 of 20. It is a forecast, not a statement that you will be attacked.",
-        "Does not match the small-business software list, so that part contributes 0 of 15.",
-        "Total 37.4 out of 100."
-      ],
-      "summary": "CVE-2026-154822 is a critical vulnerability in the affected software. MintHCM before 4.3.6 contains a weak password recovery vulnerability in AuthController::resetForgetPassword() that allows unauthenticated attackers to reset any account password by supplying an unrelated valid token. It does not match the small-business software list, so a typical shop or office may not run it.",
-      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
-      "summary_engine": "rules-v1",
-      "references": [
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/minthcm/minthcm/blob/4.3.5/api/app/Controllers/AuthController.php#L425-L462"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/minthcm/minthcm/blob/4.3.5/api/app/Routes/routes/auth.php#L164-L171"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/minthcm/minthcm/commit/dfd253304f40c8fb038f8fad47b3fffbb1f04585"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/minthcm/minthcm/releases/tag/4.3.6"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/minthcm/minthcm/security/advisories/GHSA-mw3g-j2v4-5qr8"
-        }
-      ],
-      "version_ranges": [],
-      "aliases": []
-    },
-    {
-      "id": "CVE-2026-155295",
-      "kind": "cve",
-      "cve_id": "CVE-2026-155295",
-      "title": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. Impacted is the function getVpnAccountCfg/setVpnAccou…",
-      "vendor": "",
-      "product": "",
-      "published": "2026-12-18T11:17:57.683",
-      "kev_date_added": "",
-      "description": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. Impacted is the function getVpnAccountCfg/setVpnAccountCfg/delVpnAccountCfg of the component shttpd. The manipulation leads to missing authentication. It is possible to initiate the attack remotely. The exploit has been disclosed publicly and may be used.",
-      "cvss": 9.3,
-      "cvss_version": "4.0",
-      "severity": "CRITICAL",
-      "in_kev": false,
-      "ransomware": "Unknown",
-      "epss": 0.01047,
-      "epss_percentile": 0.66066,
-      "smb_matches": [],
-      "formula_id": "smb-sa-v1",
-      "score": 37.4,
-      "score_components": {
-        "cvss": 37.2,
-        "kev": 0.0,
-        "epss": 0.2,
-        "smb": 0.0
-      },
-      "reasons": [
-        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
-        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.66. That contributes 0.2 of 20. It is a forecast, not a statement that you will be attacked.",
-        "Does not match the small-business software list, so that part contributes 0 of 15.",
-        "Total 37.4 out of 100."
-      ],
-      "summary": "CVE-2026-155295 is a critical vulnerability in the affected software. A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. It does not match the small-business software list, so a typical shop or office may not run it.",
-      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
-      "summary_engine": "rules-v1",
-      "references": [
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://vuldb.com/cve/CVE-2026-155295"
-        },
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://vuldb.com/submit/1138248"
-        },
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://vuldb.com/vuln/460950"
-        },
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://vuldb.com/vuln/460950/cti"
-        },
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://www.totolink.net/"
+          "url": "https://github.com/goshs-labs/goshs/releases/tag/v2.1.9"
         }
       ],
       "version_ranges": [],
@@ -2035,7 +1560,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.00815,
-      "epss_percentile": 0.59021,
+      "epss_percentile": 0.59056,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.4,
@@ -2088,7 +1613,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.01221,
-      "epss_percentile": 0.70423,
+      "epss_percentile": 0.70454,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.4,
@@ -2149,7 +1674,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.0091,
-      "epss_percentile": 0.61904,
+      "epss_percentile": 0.61944,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.4,
@@ -2195,22 +1720,22 @@
       "aliases": []
     },
     {
-      "id": "CVE-2026-157914",
+      "id": "CVE-2026-158540",
       "kind": "cve",
-      "cve_id": "CVE-2026-157914",
-      "title": "Lucee before 5.4.4.22 and 6.0 before 6.0.1.1 contains a missing authentication vulnerability in the Admin.cfc invoke() method that lets una…",
+      "cve_id": "CVE-2026-158540",
+      "title": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manip…",
       "vendor": "",
       "product": "",
-      "published": "2026-12-22T16:24:17.410",
+      "published": "2026-12-23T17:18:16.250",
       "kev_date_added": "",
-      "description": "Lucee before 5.4.4.22 and 6.0 before 6.0.1.1 contains a missing authentication vulnerability in the Admin.cfc invoke() method that lets unauthenticated attackers reach the cfadmin schedule action before password checks. Attackers can call Admin.cfc invoke with any password to create a scheduled task that writes attacker-controlled .cfm files under the web root, then request them to execute code.",
+      "description": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been made public and could be used.",
       "cvss": 9.3,
       "cvss_version": "4.0",
       "severity": "CRITICAL",
       "in_kev": false,
       "ransomware": "Unknown",
-      "epss": 0.01021,
-      "epss_percentile": 0.65294,
+      "epss": 0.01096,
+      "epss_percentile": 0.67431,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.4,
@@ -2223,90 +1748,269 @@
       "reasons": [
         "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
         "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.65. That contributes 0.2 of 20. It is a forecast, not a statement that you will be attacked.",
+        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.67. That contributes 0.2 of 20. It is a forecast, not a statement that you will be attacked.",
         "Does not match the small-business software list, so that part contributes 0 of 15.",
         "Total 37.4 out of 100."
       ],
-      "summary": "CVE-2026-157914 is a critical vulnerability in the affected software. Lucee before 5.4.4.22 and 6.0 before 6.0.1.1 contains a missing authentication vulnerability in the Admin.cfc invoke() method that lets unauthenticated attackers reach the cfadmin schedule action before password checks. It does not match the small-business software list, so a typical shop or office may not run it.",
+      "summary": "CVE-2026-158540 is a critical vulnerability in the affected software. A vulnerability was found in Tenda AC8 02.03.01.90_multi. It does not match the small-business software list, so a typical shop or office may not run it.",
       "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
       "summary_engine": "rules-v1",
       "references": [
         {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://gist.github.com/0xad3n/ae6d6033a90877e3ac2391cd58765f41"
+          "label": "cna@vuldb.com",
+          "url": "https://github.com/raisecnull/Security-Research/blob/main/TENDA-AC8/setWizard-BOF.md"
         },
         {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/lucee/Lucee/blob/5.4.3.16/core/src/main/cfml/context/Admin.cfc#L18-L36"
+          "label": "cna@vuldb.com",
+          "url": "https://vuldb.com/cve/CVE-2026-158540"
         },
         {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/lucee/Lucee/blob/5.4.3.16/core/src/main/java/lucee/runtime/tag/Admin.java#L549-L553"
+          "label": "cna@vuldb.com",
+          "url": "https://vuldb.com/submit/1144188"
         },
         {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/lucee/Lucee/blob/5.4.3.16/core/src/main/java/lucee/runtime/tag/Admin.java#L600-L627"
+          "label": "cna@vuldb.com",
+          "url": "https://vuldb.com/vuln/464266"
         },
         {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/lucee/Lucee/commit/57dac7c08f9db024f5dd4be28be388b9db517a90"
+          "label": "cna@vuldb.com",
+          "url": "https://vuldb.com/vuln/464266/cti"
         }
       ],
       "version_ranges": [],
       "aliases": []
     },
     {
-      "id": "CVE-2026-150239",
+      "id": "CVE-2026-158779",
       "kind": "cve",
-      "cve_id": "CVE-2026-150239",
-      "title": "rsyncwrapper versions prior to 4.0.0 contain an OS command injection vulnerability in lib/rsyncwrapper.js. The library always assembles the…",
+      "cve_id": "CVE-2026-158779",
+      "title": "Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a default credentials vulnerability that allows unauthenticated rem…",
       "vendor": "",
       "product": "",
-      "published": "2026-12-17T20:18:15.223",
+      "published": "2026-12-23T13:18:26.270",
       "kev_date_added": "",
-      "description": "rsyncwrapper versions prior to 4.0.0 contain an OS command injection vulnerability in lib/rsyncwrapper.js. The library always assembles the rsync invocation as a single command string and executes it through a shell, using /bin/sh -c on POSIX systems and cmd.exe /s /c on Windows. Its only sanitizer, escapeSpaces(), escapes space characters only and is applied only to the src, dest, include, exclude and excludeFirst options, while the host, port, privateKey and sshCmdArgs options are interpolate…",
-      "cvss": 9.2,
+      "description": "Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a default credentials vulnerability that allows unauthenticated remote attackers to gain administrative access through the web interface. Attackers can log in with the unchanged default admin:smartgateways credentials, which stay active after commissioning without enforced password changes, to take administrative control of the gateway.",
+      "cvss": 9.3,
       "cvss_version": "4.0",
       "severity": "CRITICAL",
       "in_kev": false,
       "ransomware": "Unknown",
-      "epss": 0.02739,
-      "epss_percentile": 0.86984,
+      "epss": 0.0084,
+      "epss_percentile": 0.59849,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
-      "score": 37.3,
+      "score": 37.4,
       "score_components": {
-        "cvss": 36.8,
+        "cvss": 37.2,
         "kev": 0.0,
-        "epss": 0.5,
+        "epss": 0.2,
         "smb": 0.0
       },
       "reasons": [
-        "CVSS 9.2 (4.0, CRITICAL) contributes 36.8 of 40.",
+        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
         "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "EPSS 0.03 means FIRST estimates about a 3% probability of exploitation activity in the next 30 days, percentile 0.87. That contributes 0.5 of 20. It is a forecast, not a statement that you will be attacked.",
+        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.60. That contributes 0.2 of 20. It is a forecast, not a statement that you will be attacked.",
         "Does not match the small-business software list, so that part contributes 0 of 15.",
-        "Total 37.3 out of 100."
+        "Total 37.4 out of 100."
       ],
-      "summary": "CVE-2026-150239 is a critical vulnerability in the affected software. rsyncwrapper versions prior to 4.0.0 contain an OS command injection vulnerability in lib/rsyncwrapper.js. It does not match the small-business software list, so a typical shop or office may not run it.",
+      "summary": "CVE-2026-158779 is a critical vulnerability in the affected software. Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a default credentials vulnerability that allows unauthenticated remote attackers to gain administrative access through the web interface. It does not match the small-business software list, so a typical shop or office may not run it.",
       "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
       "summary_engine": "rules-v1",
       "references": [
         {
           "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/jedrichards/rsyncwrapper/commit/526307bb308f49f0ee814575fbbcd6a8f3e122bd"
+          "url": "https://www.smartgateways.nl"
         },
         {
           "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/jedrichards/rsyncwrapper/releases/tag/v4.0.0"
+          "url": "https://www.vulncheck.com/advisories/smart-gateways-smart-meter-gateway-through-2026120201-default-administrative-credentials"
         },
         {
           "label": "disclosure@vulncheck.com",
-          "url": "https://www.npmjs.com/package/rsyncwrapper"
+          "url": "https://www.zeroscience.mk/#/advisories/ZSL-2026-6040"
         },
         {
           "label": "disclosure@vulncheck.com",
-          "url": "https://www.vulncheck.com/advisories/rsyncwrapper-before-4.0.0-os-command-injection-via-shell-interpreted-rsync-options"
+          "url": "https://www.zeroscience.mk/codes/smartgateways_creds.txt"
+        }
+      ],
+      "version_ranges": [],
+      "aliases": []
+    },
+    {
+      "id": "CVE-2026-158813",
+      "kind": "cve",
+      "cve_id": "CVE-2026-158813",
+      "title": "Milvus 2.6.16 before 2.6.25 and 3.0.0 before 3.0.3 contains a missing authentication vulnerability in HandleAlterConfig() that allows unaut…",
+      "vendor": "",
+      "product": "",
+      "published": "2026-12-23T15:18:49.667",
+      "kev_date_added": "",
+      "description": "Milvus 2.6.16 before 2.6.25 and 3.0.0 before 3.0.3 contains a missing authentication vulnerability in HandleAlterConfig() that allows unauthenticated attackers to write arbitrary etcd configuration keys via /management/config/alter. Attackers reaching management port 9091 can disable authorizationEnabled to read, modify or delete data, change superUsers, and redirect access logs to write files.",
+      "cvss": 9.3,
+      "cvss_version": "4.0",
+      "severity": "CRITICAL",
+      "in_kev": false,
+      "ransomware": "Unknown",
+      "epss": 0.0087,
+      "epss_percentile": 0.60793,
+      "smb_matches": [],
+      "formula_id": "smb-sa-v1",
+      "score": 37.4,
+      "score_components": {
+        "cvss": 37.2,
+        "kev": 0.0,
+        "epss": 0.2,
+        "smb": 0.0
+      },
+      "reasons": [
+        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
+        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
+        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.61. That contributes 0.2 of 20. It is a forecast, not a statement that you will be attacked.",
+        "Does not match the small-business software list, so that part contributes 0 of 15.",
+        "Total 37.4 out of 100."
+      ],
+      "summary": "CVE-2026-158813 is a critical vulnerability in the affected software. Milvus 2.6.16 before 2.6.25 and 3.0.0 before 3.0.3 contains a missing authentication vulnerability in HandleAlterConfig() that allows unauthenticated attackers to write arbitrary etcd configuration keys via /management/config/alter. It does not match the small-business software list, so a typical shop or office may not run it.",
+      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
+      "summary_engine": "rules-v1",
+      "references": [
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/milvus-io/milvus/blob/v3.0.2/internal/coordinator/restful_mgr_routes.go#L1278-L1300"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/milvus-io/milvus/commit/3f63d4e744d48c4c934a6405513094c568f5821e"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/milvus-io/milvus/commit/8dc64e96051f677a9b36a0ad04f9de98f839d0ea"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/milvus-io/milvus/releases/tag/v2.6.25"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/milvus-io/milvus/releases/tag/v3.0.3"
+        }
+      ],
+      "version_ranges": [],
+      "aliases": []
+    },
+    {
+      "id": "CVE-2026-159153",
+      "kind": "cve",
+      "cve_id": "CVE-2026-159153",
+      "title": "Platypush before 1.4.2 contains a path traversal vulnerability in the unauthenticated GET /resources/<path> route that allows attackers to…",
+      "vendor": "",
+      "product": "",
+      "published": "2026-12-24T00:19:21.163",
+      "kev_date_added": "",
+      "description": "Platypush before 1.4.2 contains a path traversal vulnerability in the unauthenticated GET /resources/<path> route that allows attackers to read files by bypassing an unnormalized startswith() check. Attackers can send ..%2f sequences to read config.yaml and main.db, then replay plaintext session tokens on /execute with shell.exec to run commands.",
+      "cvss": 9.3,
+      "cvss_version": "4.0",
+      "severity": "CRITICAL",
+      "in_kev": false,
+      "ransomware": "Unknown",
+      "epss": 0.00775,
+      "epss_percentile": 0.57743,
+      "smb_matches": [],
+      "formula_id": "smb-sa-v1",
+      "score": 37.4,
+      "score_components": {
+        "cvss": 37.2,
+        "kev": 0.0,
+        "epss": 0.2,
+        "smb": 0.0
+      },
+      "reasons": [
+        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
+        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
+        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.58. That contributes 0.2 of 20. It is a forecast, not a statement that you will be attacked.",
+        "Does not match the small-business software list, so that part contributes 0 of 15.",
+        "Total 37.4 out of 100."
+      ],
+      "summary": "CVE-2026-159153 is a critical vulnerability in the affected software. Platypush before 1.4.2 contains a path traversal vulnerability in the unauthenticated GET /resources/<path> route that allows attackers to read files by bypassing an unnormalized startswith() check. It does not match the small-business software list, so a typical shop or office may not run it.",
+      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
+      "summary_engine": "rules-v1",
+      "references": [
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://cwasecurity.com/research/platypush-ghsa-8722-g7jc-8v8r/"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/blacklight/platypush/blob/v1.4.1/platypush/backend/http/app/routes/resources.py#L29-L66"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/blacklight/platypush/commit/6909191220f949e8965d0577ecfc37ceb9e6ba9c"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/blacklight/platypush/releases/tag/v1.4.2"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/blacklight/platypush/security/advisories/GHSA-8722-g7jc-8v8r"
+        }
+      ],
+      "version_ranges": [],
+      "aliases": []
+    },
+    {
+      "id": "CVE-2026-159174",
+      "kind": "cve",
+      "cve_id": "CVE-2026-159174",
+      "title": "Tanq16 local-content-share through 37 contains a path traversal vulnerability in the /raw/, /download/, /delete/, /edit/ and /rename/ handl…",
+      "vendor": "",
+      "product": "",
+      "published": "2026-12-24T00:19:25.260",
+      "kev_date_added": "",
+      "description": "Tanq16 local-content-share through 37 contains a path traversal vulnerability in the /raw/, /download/, /delete/, /edit/ and /rename/ handlers in main.go. Unauthenticated remote attackers can send encoded ../ sequences that filepath.Join resolves outside data/ to read, overwrite, delete or rename server-accessible files.",
+      "cvss": 9.3,
+      "cvss_version": "4.0",
+      "severity": "CRITICAL",
+      "in_kev": false,
+      "ransomware": "Unknown",
+      "epss": 0.00879,
+      "epss_percentile": 0.61071,
+      "smb_matches": [],
+      "formula_id": "smb-sa-v1",
+      "score": 37.4,
+      "score_components": {
+        "cvss": 37.2,
+        "kev": 0.0,
+        "epss": 0.2,
+        "smb": 0.0
+      },
+      "reasons": [
+        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
+        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
+        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.61. That contributes 0.2 of 20. It is a forecast, not a statement that you will be attacked.",
+        "Does not match the small-business software list, so that part contributes 0 of 15.",
+        "Total 37.4 out of 100."
+      ],
+      "summary": "CVE-2026-159174 is a critical vulnerability in the affected software. Tanq16 local-content-share through 37 contains a path traversal vulnerability in the /raw/, /download/, /delete/, /edit/ and /rename/ handlers in main.go. It does not match the small-business software list, so a typical shop or office may not run it.",
+      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
+      "summary_engine": "rules-v1",
+      "references": [
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/Tanq16/local-content-share/blob/v37/main.go#L593-L660"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/Tanq16/local-content-share/blob/v37/main.go#L711-L794"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/Tanq16/local-content-share/pull/57"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://www.vulncheck.com/advisories/tanq16-local-content-share-through-37-path-traversal-via-file-handlers"
         }
       ],
       "version_ranges": [],
@@ -2328,7 +2032,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.00464,
-      "epss_percentile": 0.4179,
+      "epss_percentile": 0.41803,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.3,
@@ -2362,6 +2066,63 @@
       "aliases": []
     },
     {
+      "id": "CVE-2026-155832",
+      "kind": "cve",
+      "cve_id": "CVE-2026-155832",
+      "title": "NocoBase @nocobase/plugin-block-template from 1.7.0 prior to 2.2.59 contains a privilege escalation vulnerability in the blockTemplates:lin…",
+      "vendor": "",
+      "product": "",
+      "published": "2026-12-23T21:18:40.977",
+      "kev_date_added": "",
+      "description": "NocoBase @nocobase/plugin-block-template from 1.7.0 prior to 2.2.59 contains a privilege escalation vulnerability in the blockTemplates:link action, which any signed-in user may call because the plugin grants every blockTemplates action to the loggedIn role and passes the request values unfiltered to repository.create() on the blockTemplateLinks collection. Attackers with an account holding the default member role, which open sign-up grants by default, can send nested association values through…",
+      "cvss": 9.3,
+      "cvss_version": "4.0",
+      "severity": "CRITICAL",
+      "in_kev": false,
+      "ransomware": "Unknown",
+      "epss": 0.00671,
+      "epss_percentile": 0.53851,
+      "smb_matches": [],
+      "formula_id": "smb-sa-v1",
+      "score": 37.3,
+      "score_components": {
+        "cvss": 37.2,
+        "kev": 0.0,
+        "epss": 0.1,
+        "smb": 0.0
+      },
+      "reasons": [
+        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
+        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
+        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.54. That contributes 0.1 of 20. It is a forecast, not a statement that you will be attacked.",
+        "Does not match the small-business software list, so that part contributes 0 of 15.",
+        "Total 37.3 out of 100."
+      ],
+      "summary": "CVE-2026-155832 is a critical vulnerability in the affected software. NocoBase @nocobase/plugin-block-template from 1.7.0 prior to 2.2.59 contains a privilege escalation vulnerability in the blockTemplates:link action, which any signed-in user may call because the plugin grants every blockTemplates action to the loggedIn role and passes the reques… It does not match the small-business software list, so a typical shop or office may not run it.",
+      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
+      "summary_engine": "rules-v1",
+      "references": [
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/nocobase/nocobase/commit/16abf07ae18ec581be15ce7b58a66de313ebccc4"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/nocobase/nocobase/pull/11993"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/nocobase/nocobase/releases/tag/v2.2.59"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://www.vulncheck.com/advisories/nocobase-plugin-block-template-prior-to-2.2.59-privilege-escalation-via-blocktemplates-link"
+        }
+      ],
+      "version_ranges": [],
+      "aliases": []
+    },
+    {
       "id": "CVE-2026-155911",
       "kind": "cve",
       "cve_id": "CVE-2026-155911",
@@ -2377,7 +2138,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.00718,
-      "epss_percentile": 0.55696,
+      "epss_percentile": 0.55738,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.3,
@@ -2409,250 +2170,6 @@
         {
           "label": "disclosure@vulncheck.com",
           "url": "https://www.vulncheck.com/advisories/linkpi-enc1-builds-20231130-through-20260930-unauthenticated-rce-via-link-relay-php"
-        }
-      ],
-      "version_ranges": [],
-      "aliases": []
-    },
-    {
-      "id": "CVE-2026-156911",
-      "kind": "cve",
-      "cve_id": "CVE-2026-156911",
-      "title": "A vulnerability was found in Edimax BR-6428nS 1.16. This impacts the function formUpload of the file /bin/webs of the component Web Server.…",
-      "vendor": "",
-      "product": "",
-      "published": "2026-12-22T16:23:36.777",
-      "kev_date_added": "",
-      "description": "A vulnerability was found in Edimax BR-6428nS 1.16. This impacts the function formUpload of the file /bin/webs of the component Web Server. The manipulation of the argument binary results in improper verification of cryptographic signature. The attack may be launched remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "cvss": 9.3,
-      "cvss_version": "4.0",
-      "severity": "CRITICAL",
-      "in_kev": false,
-      "ransomware": "Unknown",
-      "epss": 0.00328,
-      "epss_percentile": 0.27652,
-      "smb_matches": [],
-      "formula_id": "smb-sa-v1",
-      "score": 37.3,
-      "score_components": {
-        "cvss": 37.2,
-        "kev": 0.0,
-        "epss": 0.1,
-        "smb": 0.0
-      },
-      "reasons": [
-        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
-        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "EPSS 0.00 means FIRST estimates about a 0% probability of exploitation activity in the next 30 days, percentile 0.28. That contributes 0.1 of 20. It is a forecast, not a statement that you will be attacked.",
-        "Does not match the small-business software list, so that part contributes 0 of 15.",
-        "Total 37.3 out of 100."
-      ],
-      "summary": "CVE-2026-156911 is a critical vulnerability in the affected software. A vulnerability was found in Edimax BR-6428nS 1.16. It does not match the small-business software list, so a typical shop or office may not run it.",
-      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
-      "summary_engine": "rules-v1",
-      "references": [
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://github.com/ruanyi101/router-firmware-security-advisories/tree/main/edimax/br-6428ns_v2/1.16/BR6428NSV2-F1"
-        },
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://vuldb.com/cve/CVE-2026-156911"
-        },
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://vuldb.com/submit/1114048"
-        },
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://vuldb.com/vuln/462835"
-        },
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://vuldb.com/vuln/462835/cti"
-        }
-      ],
-      "version_ranges": [],
-      "aliases": []
-    },
-    {
-      "id": "CVE-2026-157933",
-      "kind": "cve",
-      "cve_id": "CVE-2026-157933",
-      "title": "Hanko before 3.1.0 contains an improper authentication vulnerability in LinkAccount() that skips the email verification check for Flow API…",
-      "vendor": "",
-      "product": "",
-      "published": "2026-12-22T16:24:22.477",
-      "kev_date_added": "",
-      "description": "Hanko before 3.1.0 contains an improper authentication vulnerability in LinkAccount() that skips the email verification check for Flow API OAuth/OIDC logins. Unauthenticated attackers can sign in at a configured provider with an unverified victim email to link the identity and receive a login token for the victim's account.",
-      "cvss": 9.3,
-      "cvss_version": "4.0",
-      "severity": "CRITICAL",
-      "in_kev": false,
-      "ransomware": "Unknown",
-      "epss": 0.00674,
-      "epss_percentile": 0.53957,
-      "smb_matches": [],
-      "formula_id": "smb-sa-v1",
-      "score": 37.3,
-      "score_components": {
-        "cvss": 37.2,
-        "kev": 0.0,
-        "epss": 0.1,
-        "smb": 0.0
-      },
-      "reasons": [
-        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
-        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.54. That contributes 0.1 of 20. It is a forecast, not a statement that you will be attacked.",
-        "Does not match the small-business software list, so that part contributes 0 of 15.",
-        "Total 37.3 out of 100."
-      ],
-      "summary": "CVE-2026-157933 is a critical vulnerability in the affected software. Hanko before 3.1.0 contains an improper authentication vulnerability in LinkAccount() that skips the email verification check for Flow API OAuth/OIDC logins. It does not match the small-business software list, so a typical shop or office may not run it.",
-      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
-      "summary_engine": "rules-v1",
-      "references": [
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/teamhanko/hanko/blob/backend/v3.0.5/backend/flow_api/flow/shared/action_thirdparty_oauth.go#L87"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/teamhanko/hanko/blob/backend/v3.0.5/backend/thirdparty/linking.go#L23-L28"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/teamhanko/hanko/commit/0dfee492696c49e80e37b708c82cf705208dd9a5"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/teamhanko/hanko/pull/2885"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/teamhanko/hanko/releases/tag/backend/v3.1.0"
-        }
-      ],
-      "version_ranges": [],
-      "aliases": []
-    },
-    {
-      "id": "CVE-2026-158271",
-      "kind": "cve",
-      "cve_id": "CVE-2026-158271",
-      "title": "rConfig Core 8.0.0 before 8.3.10 and rConfig Pro 8.0.0 before 8.5.1 contain a cross-site scripting vulnerability via client-side Vue templa…",
-      "vendor": "",
-      "product": "",
-      "published": "2026-12-22T23:18:36.217",
-      "kev_date_added": "",
-      "description": "rConfig Core 8.0.0 before 8.3.10 and rConfig Pro 8.0.0 before 8.5.1 contain a cross-site scripting vulnerability via client-side Vue template injection on sign-in pages, allowing attackers to execute script in victims' browsers. Authenticated users can store Vue expressions in the login banner via PATCH /api/settings/banner/1, and unauthenticated attackers can craft /password/reset/{token} links to steal sign-in credentials and act within victim sessions.",
-      "cvss": 9.3,
-      "cvss_version": "4.0",
-      "severity": "CRITICAL",
-      "in_kev": false,
-      "ransomware": "Unknown",
-      "epss": 0.00527,
-      "epss_percentile": 0.46169,
-      "smb_matches": [],
-      "formula_id": "smb-sa-v1",
-      "score": 37.3,
-      "score_components": {
-        "cvss": 37.2,
-        "kev": 0.0,
-        "epss": 0.1,
-        "smb": 0.0
-      },
-      "reasons": [
-        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
-        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.46. That contributes 0.1 of 20. It is a forecast, not a statement that you will be attacked.",
-        "Does not match the small-business software list, so that part contributes 0 of 15.",
-        "Total 37.3 out of 100."
-      ],
-      "summary": "CVE-2026-158271 is a critical vulnerability in the affected software. rConfig Core 8.0.0 before 8.3.10 and rConfig Pro 8.0.0 before 8.5.1 contain a cross-site scripting vulnerability via client-side Vue template injection on sign-in pages, allowing attackers to execute script in victims' browsers. It does not match the small-business software list, so a typical shop or office may not run it.",
-      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
-      "summary_engine": "rules-v1",
-      "references": [
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/rconfig/rconfig/blob/core-8.3.9/resources/views/auth/login.blade.php#L18"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/rconfig/rconfig/blob/core-8.3.9/resources/views/auth/passwords/reset.blade.php#L9"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/rconfig/rconfig/commit/3664aa2e62469c60fe98e71f8c4dbc96f196d0ca"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/rconfig/rconfig/releases/tag/core-8.3.10"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/rconfig/rconfig/security/advisories/GHSA-57fp-gf7r-fv4m"
-        }
-      ],
-      "version_ranges": [],
-      "aliases": []
-    },
-    {
-      "id": "CVE-2026-158278",
-      "kind": "cve",
-      "cve_id": "CVE-2026-158278",
-      "title": "Outstatic 1.5.0-canary.0 before 2.2.6 contains a cross-site scripting vulnerability in the /api/outstatic/media/* route that serves fetched…",
-      "vendor": "",
-      "product": "",
-      "published": "2026-12-22T23:18:37.670",
-      "kev_date_added": "",
-      "description": "Outstatic 1.5.0-canary.0 before 2.2.6 contains a cross-site scripting vulnerability in the /api/outstatic/media/* route that serves fetched GitHub files without Content-Type or CSP headers. Attackers can send signed-in editors a media link to attacker-hosted HTML or SVG files, executing script that steals the editor's session and repo-scoped GitHub token.",
-      "cvss": 9.3,
-      "cvss_version": "4.0",
-      "severity": "CRITICAL",
-      "in_kev": false,
-      "ransomware": "Unknown",
-      "epss": 0.00474,
-      "epss_percentile": 0.42532,
-      "smb_matches": [],
-      "formula_id": "smb-sa-v1",
-      "score": 37.3,
-      "score_components": {
-        "cvss": 37.2,
-        "kev": 0.0,
-        "epss": 0.1,
-        "smb": 0.0
-      },
-      "reasons": [
-        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
-        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "EPSS 0.00 means FIRST estimates about a 0% probability of exploitation activity in the next 30 days, percentile 0.43. That contributes 0.1 of 20. It is a forecast, not a statement that you will be attacked.",
-        "Does not match the small-business software list, so that part contributes 0 of 15.",
-        "Total 37.3 out of 100."
-      ],
-      "summary": "CVE-2026-158278 is a critical vulnerability in the affected software. Outstatic 1.5.0-canary.0 before 2.2.6 contains a cross-site scripting vulnerability in the /api/outstatic/media/* route that serves fetched GitHub files without Content-Type or CSP headers. It does not match the small-business software list, so a typical shop or office may not run it.",
-      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
-      "summary_engine": "rules-v1",
-      "references": [
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/avitorio/outstatic/blob/v2.2.5/packages/outstatic/src/app/api/media/index.ts#L55-L78"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/avitorio/outstatic/commit/79fc5b4d647cc627926792ad4ddbcec6ebb1927f"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/avitorio/outstatic/releases/tag/v2.2.6"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/avitorio/outstatic/security/advisories/GHSA-m5mx-r6vf-843p"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://www.vulncheck.com/advisories/outstatic-1.5.0-canary.0-before-2.2.6-xss-via-media-route-content-type"
         }
       ],
       "version_ranges": [],
@@ -2899,6 +2416,45 @@
       "aliases": []
     },
     {
+      "id": "news-a71864a51890",
+      "kind": "news",
+      "cve_id": null,
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "vendor": "",
+      "product": "",
+      "published": "2026-12-24T09:00:43-05:00",
+      "description": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+      "source": "BleepingComputer",
+      "cvss": null,
+      "severity": null,
+      "in_kev": false,
+      "epss": null,
+      "smb_matches": [],
+      "formula_id": "news-relevance-v1",
+      "score": 10.0,
+      "score_components": {
+        "smb": 0.0,
+        "urgency": 10.0
+      },
+      "reasons": [
+        "This is a news headline, so it does not use the CVE impact formula. Relevance is capped at 20.",
+        "Does not mention the small-business software list: 0 of 10.",
+        "Uses the urgency term 'data breach': 10.0 of 10.",
+        "Total 10.0 out of 20 on the news scale."
+      ],
+      "summary": "Headline from BleepingComputer: KFC Japan warns of data breach affecting up to 17.45 million customers. This is a news item from a third party. It is not a finding on your network, and this project has not verified the article.",
+      "what_to_do": "Read it only if it names software you use. It did not match the small-business list.",
+      "summary_engine": "rules-v1",
+      "references": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+        }
+      ],
+      "version_ranges": [],
+      "aliases": []
+    },
+    {
       "id": "news-1d81e82624ab",
       "kind": "news",
       "cve_id": null,
@@ -2934,47 +2490,6 @@
         {
           "label": "The Hacker News",
           "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
-        }
-      ],
-      "version_ranges": [],
-      "aliases": []
-    },
-    {
-      "id": "news-149133e2d413",
-      "kind": "news",
-      "cve_id": null,
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "vendor": "",
-      "product": "",
-      "published": "2026-12-24T05:50:25-05:00",
-      "description": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
-      "source": "BleepingComputer",
-      "cvss": null,
-      "severity": null,
-      "in_kev": false,
-      "epss": null,
-      "smb_matches": [
-        "Windows"
-      ],
-      "formula_id": "news-relevance-v1",
-      "score": 10.0,
-      "score_components": {
-        "smb": 10.0,
-        "urgency": 0.0
-      },
-      "reasons": [
-        "This is a news headline, so it does not use the CVE impact formula. Relevance is capped at 20.",
-        "Mentions software on the small-business list (Windows): 10.0 of 10.",
-        "No ransomware, zero-day, or active-exploitation wording: 0 of 10.",
-        "Total 10.0 out of 20 on the news scale."
-      ],
-      "summary": "Headline from BleepingComputer: Microsoft shares mitigations for unpatched Windows SMB flaw. This is a news item from a third party. It is not a finding on your network, and this project has not verified the article.",
-      "what_to_do": "If you use Windows, read the article and ask whoever looks after your IT whether you need to patch or change a setting.",
-      "summary_engine": "rules-v1",
-      "references": [
-        {
-          "label": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
         }
       ],
       "version_ranges": [],
