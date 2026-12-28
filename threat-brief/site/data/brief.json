@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T11:11:24.488385+00:00",
+  "generated_at": "2026-12-28T13:12:11.379323+00:00",
   "mode": "live",
   "formula": {
     "id": "smb-sa-v1",
@@ -18,13 +18,13 @@
     }
   },
   "counts": {
-    "catalog_cves": 2188,
+    "catalog_cves": 2257,
     "brief_items": 48,
     "brief_cves": 40,
     "brief_news": 8,
     "kev": 1867,
-    "nvd": 322,
-    "epss": 309
+    "nvd": 391,
+    "epss": 364
   },
   "warnings": [],
   "sources": [
@@ -117,7 +117,7 @@
       "in_kev": true,
       "ransomware": "Unknown",
       "epss": 0.01143,
-      "epss_percentile": 0.68479,
+      "epss_percentile": 0.68492,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 57.6,
@@ -395,7 +395,7 @@
       "in_kev": true,
       "ransomware": "Unknown",
       "epss": 0.99026,
-      "epss_percentile": 0.99931,
+      "epss_percentile": 0.99932,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 44.8,
@@ -475,7 +475,7 @@
       "in_kev": true,
       "ransomware": "Unknown",
       "epss": 0.12421,
-      "epss_percentile": 0.96435,
+      "epss_percentile": 0.96437,
       "smb_matches": [
         "Fortinet"
       ],
@@ -642,7 +642,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.01035,
-      "epss_percentile": 0.65656,
+      "epss_percentile": 0.65665,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 40.2,
@@ -703,7 +703,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.00838,
-      "epss_percentile": 0.59612,
+      "epss_percentile": 0.59626,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 40.2,
@@ -749,6 +749,128 @@
       "aliases": []
     },
     {
+      "id": "CVE-2026-160317",
+      "kind": "cve",
+      "cve_id": "CVE-2026-160317",
+      "title": "A vulnerability was detected in Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19. Affected is an unknown function of the component SetSFPA…",
+      "vendor": "",
+      "product": "",
+      "published": "2026-12-27T22:19:00.697",
+      "kev_date_added": "",
+      "description": "A vulnerability was detected in Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19. Affected is an unknown function of the component SetSFPAdapterInfo daemon. Performing a manipulation results in os command injection. Remote exploitation of the attack is possible. Upgrading to version 2.30.14 is able to address this issue. It is advisable to upgrade the affected component.",
+      "cvss": 10.0,
+      "cvss_version": "4.0",
+      "severity": "CRITICAL",
+      "in_kev": false,
+      "ransomware": "Unknown",
+      "epss": null,
+      "epss_percentile": null,
+      "smb_matches": [],
+      "formula_id": "smb-sa-v1",
+      "score": 40.0,
+      "score_components": {
+        "cvss": 40.0,
+        "kev": 0.0,
+        "epss": 0.0,
+        "smb": 0.0
+      },
+      "reasons": [
+        "CVSS 10.0 (4.0, CRITICAL) contributes 40.0 of 40.",
+        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
+        "No EPSS score was available for this entry, so that part contributes 0 of 20.",
+        "Does not match the small-business software list, so that part contributes 0 of 15.",
+        "Total 40.0 out of 100."
+      ],
+      "summary": "CVE-2026-160317 is a critical vulnerability in the affected software. A vulnerability was detected in Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19. It does not match the small-business software list, so a typical shop or office may not run it.",
+      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
+      "summary_engine": "rules-v1",
+      "references": [
+        {
+          "label": "cna@vuldb.com",
+          "url": "https://download.tek.com/document/TEK-PSA-004-122026.pdf?_gl=1*317v9o*_gcl_au*MTQxNDA3NTU4NC4xNzkwMDg3NzM5LjI4OTc2NzkwNi4xNzk3Mjc1MzA1LjE3OTcyNzUzMDQ.*_ga*OTIyNTU2NDY5LjE3NTAyODI4ODg.*_ga_1HMYS1JH9M*czE3OTczNzc1ODEkbzM2MyRnMSR0MTc5NzM3ODUzNyRqMjAkbDAkaDAk"
+        },
+        {
+          "label": "cna@vuldb.com",
+          "url": "https://vuldb.com/cve/CVE-2026-160317"
+        },
+        {
+          "label": "cna@vuldb.com",
+          "url": "https://vuldb.com/submit/1167428"
+        },
+        {
+          "label": "cna@vuldb.com",
+          "url": "https://vuldb.com/vuln/465586"
+        },
+        {
+          "label": "cna@vuldb.com",
+          "url": "https://vuldb.com/vuln/465586/cti"
+        }
+      ],
+      "version_ranges": [],
+      "aliases": []
+    },
+    {
+      "id": "CVE-2026-160651",
+      "kind": "cve",
+      "cve_id": "CVE-2026-160651",
+      "title": "sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions re…",
+      "vendor": "",
+      "product": "",
+      "published": "2026-12-28T02:19:19.840",
+      "kev_date_added": "",
+      "description": "sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorized_keys. Unauthenticated remote attackers connecting with a matching username can log in with any password and reach upstream hosts or pods using stored keys, secrets or pods/exec access.",
+      "cvss": 10.0,
+      "cvss_version": "4.0",
+      "severity": "CRITICAL",
+      "in_kev": false,
+      "ransomware": "Unknown",
+      "epss": null,
+      "epss_percentile": null,
+      "smb_matches": [],
+      "formula_id": "smb-sa-v1",
+      "score": 40.0,
+      "score_components": {
+        "cvss": 40.0,
+        "kev": 0.0,
+        "epss": 0.0,
+        "smb": 0.0
+      },
+      "reasons": [
+        "CVSS 10.0 (4.0, CRITICAL) contributes 40.0 of 40.",
+        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
+        "No EPSS score was available for this entry, so that part contributes 0 of 20.",
+        "Does not match the small-business software list, so that part contributes 0 of 15.",
+        "Total 40.0 out of 100."
+      ],
+      "summary": "CVE-2026-160651 is a critical vulnerability in the affected software. sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorized_keys. It does not match the small-business software list, so a typical shop or office may not run it.",
+      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
+      "summary_engine": "rules-v1",
+      "references": [
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/tg123/sshpiper/blob/v1.6.3/plugin/kubernetes/skel.go#L156-L177"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/tg123/sshpiper/blob/v1.6.3/plugin/yaml/skel.go#L169-L171"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/tg123/sshpiper/blob/v1.6.3/plugin/yaml/skel.go#L50-L71"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/tg123/sshpiper/commit/e23b80e0001d7cba031dbb84030812e10b845c5f"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/tg123/sshpiper/releases/tag/v1.6.4"
+        }
+      ],
+      "version_ranges": [],
+      "aliases": []
+    },
+    {
       "id": "CVE-2026-160191",
       "kind": "cve",
       "cve_id": "CVE-2026-160191",
@@ -763,23 +885,23 @@
       "severity": "CRITICAL",
       "in_kev": false,
       "ransomware": "Unknown",
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.00685,
+      "epss_percentile": 0.54224,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
-      "score": 39.2,
+      "score": 39.3,
       "score_components": {
         "cvss": 39.2,
         "kev": 0.0,
-        "epss": 0.0,
+        "epss": 0.1,
         "smb": 0.0
       },
       "reasons": [
         "CVSS 9.8 (3.1, CRITICAL) contributes 39.2 of 40.",
         "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "No EPSS score was available for this entry, so that part contributes 0 of 20.",
+        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.54. That contributes 0.1 of 20. It is a forecast, not a statement that you will be attacked.",
         "Does not match the small-business software list, so that part contributes 0 of 15.",
-        "Total 39.2 out of 100."
+        "Total 39.3 out of 100."
       ],
       "summary": "CVE-2026-160191 is a critical vulnerability in the affected software. Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. It does not match the small-business software list, so a typical shop or office may not run it.",
       "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
@@ -809,7 +931,7 @@
       "in_kev": true,
       "ransomware": "Unknown",
       "epss": 0.69528,
-      "epss_percentile": 0.9939,
+      "epss_percentile": 0.99391,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 38.9,
@@ -834,6 +956,67 @@
       "aliases": []
     },
     {
+      "id": "CVE-2026-160415",
+      "kind": "cve",
+      "cve_id": "CVE-2026-160415",
+      "title": "Volumio before 4.264 contains an OS command injection vulnerability that allows unauthenticated attackers to invoke plugin methods through…",
+      "vendor": "",
+      "product": "",
+      "published": "2026-12-26T22:18:40.837",
+      "kev_date_added": "",
+      "description": "Volumio before 4.264 contains an OS command injection vulnerability that allows unauthenticated attackers to invoke plugin methods through the Socket.IO callMethod event handler. Attackers reaching port 3000 can inject shell commands into methods like setTimezone() or setHostname(), executing them via execSync as the volumio user or as root.",
+      "cvss": 9.3,
+      "cvss_version": "4.0",
+      "severity": "CRITICAL",
+      "in_kev": false,
+      "ransomware": "Unknown",
+      "epss": 0.05458,
+      "epss_percentile": 0.93176,
+      "smb_matches": [],
+      "formula_id": "smb-sa-v1",
+      "score": 38.3,
+      "score_components": {
+        "cvss": 37.2,
+        "kev": 0.0,
+        "epss": 1.1,
+        "smb": 0.0
+      },
+      "reasons": [
+        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
+        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
+        "EPSS 0.05 means FIRST estimates about a 5% probability of exploitation activity in the next 30 days, percentile 0.93. That contributes 1.1 of 20. It is a forecast, not a statement that you will be attacked.",
+        "Does not match the small-business software list, so that part contributes 0 of 15.",
+        "Total 38.3 out of 100."
+      ],
+      "summary": "CVE-2026-160415 is a critical vulnerability in the affected software. Volumio before 4.264 contains an OS command injection vulnerability that allows unauthenticated attackers to invoke plugin methods through the Socket.IO callMethod event handler. It does not match the small-business software list, so a typical shop or office may not run it.",
+      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
+      "summary_engine": "rules-v1",
+      "references": [
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/volumio/volumio3-backend/blob/bfc5bc242ecdc0e4bdda1dd5eadf831638dd0a94/app/index.js#L1090-L1102"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/volumio/volumio3-backend/blob/bfc5bc242ecdc0e4bdda1dd5eadf831638dd0a94/app/plugins/system_controller/system/index.js#L1696-L1703"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/volumio/volumio3-backend/blob/bfc5bc242ecdc0e4bdda1dd5eadf831638dd0a94/app/plugins/user_interface/websocket/index.js#L329-L337"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/volumio/volumio3-backend/commit/96d25e92be38834f207995ad86274a4f4aa36dbc"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/volumio/volumio3-backend/pull/368"
+        }
+      ],
+      "version_ranges": [],
+      "aliases": []
+    },
+    {
       "id": "CVE-2026-158251",
       "kind": "cve",
       "cve_id": "CVE-2026-158251",
@@ -849,7 +1032,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.02657,
-      "epss_percentile": 0.86569,
+      "epss_percentile": 0.86577,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 38.1,
@@ -910,7 +1093,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.03489,
-      "epss_percentile": 0.89784,
+      "epss_percentile": 0.89789,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.9,
@@ -1003,7 +1186,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.03204,
-      "epss_percentile": 0.88878,
+      "epss_percentile": 0.88885,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.8,
@@ -1064,7 +1247,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.03138,
-      "epss_percentile": 0.88647,
+      "epss_percentile": 0.88654,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.8,
@@ -1125,7 +1308,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.01067,
-      "epss_percentile": 0.66643,
+      "epss_percentile": 0.66654,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.8,
@@ -1185,8 +1368,8 @@
       "severity": "CRITICAL",
       "in_kev": false,
       "ransomware": "Unknown",
-      "epss": 0.00757,
-      "epss_percentile": 0.56927,
+      "epss": 0.00987,
+      "epss_percentile": 0.6426,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.8,
@@ -1199,7 +1382,7 @@
       "reasons": [
         "CVSS 9.4 (4.0, CRITICAL) contributes 37.6 of 40.",
         "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.57. That contributes 0.2 of 20. It is a forecast, not a statement that you will be attacked.",
+        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.64. That contributes 0.2 of 20. It is a forecast, not a statement that you will be attacked.",
         "Does not match the small-business software list, so that part contributes 0 of 15.",
         "Total 37.8 out of 100."
       ],
@@ -1247,7 +1430,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.00703,
-      "epss_percentile": 0.54911,
+      "epss_percentile": 0.54927,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.7,
@@ -1296,7 +1479,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.02438,
-      "epss_percentile": 0.85242,
+      "epss_percentile": 0.85251,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.7,
@@ -1357,7 +1540,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.00656,
-      "epss_percentile": 0.52882,
+      "epss_percentile": 0.52898,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.7,
@@ -1406,7 +1589,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.00701,
-      "epss_percentile": 0.54847,
+      "epss_percentile": 0.54862,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.7,
@@ -1467,7 +1650,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.02311,
-      "epss_percentile": 0.84386,
+      "epss_percentile": 0.84394,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.7,
@@ -1513,6 +1696,51 @@
       "aliases": []
     },
     {
+      "id": "CVE-2026-160190",
+      "kind": "cve",
+      "cve_id": "CVE-2026-160190",
+      "title": "Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects A…",
+      "vendor": "",
+      "product": "",
+      "published": "2026-12-26T12:18:31.133",
+      "kev_date_added": "",
+      "description": "Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02.",
+      "cvss": 9.4,
+      "cvss_version": "3.1",
+      "severity": "CRITICAL",
+      "in_kev": false,
+      "ransomware": "Unknown",
+      "epss": 0.00635,
+      "epss_percentile": 0.51888,
+      "smb_matches": [],
+      "formula_id": "smb-sa-v1",
+      "score": 37.7,
+      "score_components": {
+        "cvss": 37.6,
+        "kev": 0.0,
+        "epss": 0.1,
+        "smb": 0.0
+      },
+      "reasons": [
+        "CVSS 9.4 (3.1, CRITICAL) contributes 37.6 of 40.",
+        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
+        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.52. That contributes 0.1 of 20. It is a forecast, not a statement that you will be attacked.",
+        "Does not match the small-business software list, so that part contributes 0 of 15.",
+        "Total 37.7 out of 100."
+      ],
+      "summary": "CVE-2026-160190 is a critical vulnerability in the affected software. Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. It does not match the small-business software list, so a typical shop or office may not run it.",
+      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
+      "summary_engine": "rules-v1",
+      "references": [
+        {
+          "label": "iletisim@usom.gov.tr",
+          "url": "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1820"
+        }
+      ],
+      "version_ranges": [],
+      "aliases": []
+    },
+    {
       "id": "CVE-2020-37295",
       "kind": "cve",
       "cve_id": "CVE-2020-37295",
@@ -1528,7 +1756,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.02086,
-      "epss_percentile": 0.82682,
+      "epss_percentile": 0.8269,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.6,
@@ -1585,7 +1813,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.02198,
-      "epss_percentile": 0.83561,
+      "epss_percentile": 0.8357,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.6,
@@ -1631,17 +1859,17 @@
       "aliases": []
     },
     {
-      "id": "CVE-2026-160190",
+      "id": "CVE-2026-160639",
       "kind": "cve",
-      "cve_id": "CVE-2026-160190",
-      "title": "Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects A…",
+      "cve_id": "CVE-2026-160639",
+      "title": "Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit Secrets to run commands via untrust…",
       "vendor": "",
       "product": "",
-      "published": "2026-12-26T12:18:31.133",
+      "published": "2026-12-28T00:19:12.723",
       "kev_date_added": "",
-      "description": "Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02.",
+      "description": "Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit Secrets to run commands via untrusted kubeconfig exec plugins in handleCAPIClusterConnect(). Attackers can plant a malicious <cluster>-kubeconfig Cluster API Secret whose exec plugin runs on the operator's workstation upon Connect, exposing kubeconfig and cloud credentials.",
       "cvss": 9.4,
-      "cvss_version": "3.1",
+      "cvss_version": "4.0",
       "severity": "CRITICAL",
       "in_kev": false,
       "ransomware": "Unknown",
@@ -1657,19 +1885,35 @@
         "smb": 0.0
       },
       "reasons": [
-        "CVSS 9.4 (3.1, CRITICAL) contributes 37.6 of 40.",
+        "CVSS 9.4 (4.0, CRITICAL) contributes 37.6 of 40.",
         "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
         "No EPSS score was available for this entry, so that part contributes 0 of 20.",
         "Does not match the small-business software list, so that part contributes 0 of 15.",
         "Total 37.6 out of 100."
       ],
-      "summary": "CVE-2026-160190 is a critical vulnerability in the affected software. Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. It does not match the small-business software list, so a typical shop or office may not run it.",
+      "summary": "CVE-2026-160639 is a critical vulnerability in the affected software. Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit Secrets to run commands via untrusted kubeconfig exec plugins in handleCAPIClusterConnect(). It does not match the small-business software list, so a typical shop or office may not run it.",
       "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
       "summary_engine": "rules-v1",
       "references": [
         {
-          "label": "iletisim@usom.gov.tr",
-          "url": "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1820"
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/skyhook-io/radar/blob/v1.21.4/internal/server/server.go#L5473-L5571"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/skyhook-io/radar/commit/a45e34f8fcf4d3ab724ea99d5f70a59d88cb4ca8"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/skyhook-io/radar/releases/tag/v1.21.5"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/skyhook-io/radar/security/advisories/GHSA-h4q4-5hfg-qpqc"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://www.vulncheck.com/advisories/radar-1.4.4-before-1.21.5-code-execution-via-cluster-api-kubeconfig-exec-plugin"
         }
       ],
       "version_ranges": [],
@@ -1691,7 +1935,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.01518,
-      "epss_percentile": 0.76057,
+      "epss_percentile": 0.76071,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.5,
@@ -1752,7 +1996,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.01399,
-      "epss_percentile": 0.74068,
+      "epss_percentile": 0.74084,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.5,
@@ -1798,6 +2042,67 @@
       "aliases": []
     },
     {
+      "id": "CVE-2026-160235",
+      "kind": "cve",
+      "cve_id": "CVE-2026-160235",
+      "title": "Ycode 1.8.0 before 1.43.0 contains an authentication bypass vulnerability in verifyApiAuth() in proxy.ts that fails open when getSupabaseEn…",
+      "vendor": "",
+      "product": "",
+      "published": "2026-12-26T14:19:12.953",
+      "kev_date_added": "",
+      "description": "Ycode 1.8.0 before 1.43.0 contains an authentication bypass vulnerability in verifyApiAuth() in proxy.ts that fails open when getSupabaseEnvConfig() returns null. Unauthenticated attackers can call protected /ycode/api/* routes on direct-connection configured instances to mint API keys, publish content, upload files, and take over the site builder.",
+      "cvss": 9.3,
+      "cvss_version": "4.0",
+      "severity": "CRITICAL",
+      "in_kev": false,
+      "ransomware": "Unknown",
+      "epss": 0.01471,
+      "epss_percentile": 0.75313,
+      "smb_matches": [],
+      "formula_id": "smb-sa-v1",
+      "score": 37.5,
+      "score_components": {
+        "cvss": 37.2,
+        "kev": 0.0,
+        "epss": 0.3,
+        "smb": 0.0
+      },
+      "reasons": [
+        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
+        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
+        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.75. That contributes 0.3 of 20. It is a forecast, not a statement that you will be attacked.",
+        "Does not match the small-business software list, so that part contributes 0 of 15.",
+        "Total 37.5 out of 100."
+      ],
+      "summary": "CVE-2026-160235 is a critical vulnerability in the affected software. Ycode 1.8.0 before 1.43.0 contains an authentication bypass vulnerability in verifyApiAuth() in proxy.ts that fails open when getSupabaseEnvConfig() returns null. It does not match the small-business software list, so a typical shop or office may not run it.",
+      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
+      "summary_engine": "rules-v1",
+      "references": [
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/ycode/ycode/blob/1.42.2/proxy.ts#L107-L115"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/ycode/ycode/blob/1.42.2/proxy.ts#L36-L58"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/ycode/ycode/commit/b490bba9b506ceed0dda4b1fa57419fd9245788a"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/ycode/ycode/releases/tag/1.43.0"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/ycode/ycode/security/advisories/GHSA-g6pq-gm39-756x"
+        }
+      ],
+      "version_ranges": [],
+      "aliases": []
+    },
+    {
       "id": "CVE-2026-155832",
       "kind": "cve",
       "cve_id": "CVE-2026-155832",
@@ -1813,7 +2118,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.01177,
-      "epss_percentile": 0.69344,
+      "epss_percentile": 0.69357,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.4,
@@ -1849,299 +2154,6 @@
         {
           "label": "disclosure@vulncheck.com",
           "url": "https://www.vulncheck.com/advisories/nocobase-plugin-block-template-prior-to-2.2.59-privilege-escalation-via-blocktemplates-link"
-        }
-      ],
-      "version_ranges": [],
-      "aliases": []
-    },
-    {
-      "id": "CVE-2026-156144",
-      "kind": "cve",
-      "cve_id": "CVE-2026-156144",
-      "title": "Snipe-IT before 8.8.1 contains a CSS sanitizer bypass vulnerability in show_custom_css() that allows authenticated superusers to load exter…",
-      "vendor": "",
-      "product": "",
-      "published": "2026-12-20T21:17:10.553",
-      "kev_date_added": "",
-      "description": "Snipe-IT before 8.8.1 contains a CSS sanitizer bypass vulnerability in show_custom_css() that allows authenticated superusers to load external resources via unsanitized image-set() and image() functions. Attackers can combine attribute selectors with background-image rules to exfiltrate CSRF tokens character-by-character, enabling account takeover of other superusers.",
-      "cvss": 9.3,
-      "cvss_version": "4.0",
-      "severity": "CRITICAL",
-      "in_kev": false,
-      "ransomware": "Unknown",
-      "epss": 0.00815,
-      "epss_percentile": 0.58878,
-      "smb_matches": [],
-      "formula_id": "smb-sa-v1",
-      "score": 37.4,
-      "score_components": {
-        "cvss": 37.2,
-        "kev": 0.0,
-        "epss": 0.2,
-        "smb": 0.0
-      },
-      "reasons": [
-        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
-        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.59. That contributes 0.2 of 20. It is a forecast, not a statement that you will be attacked.",
-        "Does not match the small-business software list, so that part contributes 0 of 15.",
-        "Total 37.4 out of 100."
-      ],
-      "summary": "CVE-2026-156144 is a critical vulnerability in the affected software. Snipe-IT before 8.8.1 contains a CSS sanitizer bypass vulnerability in show_custom_css() that allows authenticated superusers to load external resources via unsanitized image-set() and image() functions. It does not match the small-business software list, so a typical shop or office may not run it.",
-      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
-      "summary_engine": "rules-v1",
-      "references": [
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/grokability/snipe-it/commit/843977e67b199ed24070ce5c722b772531b4ccbc"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/grokability/snipe-it/security/advisories/GHSA-m5cw-xqr3-8f8x"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://www.vulncheck.com/advisories/snipe-it-before-8.8.1-custom-css-sanitizer-bypass-via-image-set"
-        }
-      ],
-      "version_ranges": [],
-      "aliases": []
-    },
-    {
-      "id": "CVE-2026-156281",
-      "kind": "cve",
-      "cve_id": "CVE-2026-156281",
-      "title": "A weakness has been identified in TOTOLINK CA3000X-PoE 9.4.0cu.905. This affects an unknown function of the file /usr/sbin/shttpd of the co…",
-      "vendor": "",
-      "product": "",
-      "published": "2026-12-21T15:38:02.987",
-      "kev_date_added": "",
-      "description": "A weakness has been identified in TOTOLINK CA3000X-PoE 9.4.0cu.905. This affects an unknown function of the file /usr/sbin/shttpd of the component shttpd Request Dispatcher. Executing a manipulation of the argument t/p can lead to improper authentication. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks.",
-      "cvss": 9.3,
-      "cvss_version": "4.0",
-      "severity": "CRITICAL",
-      "in_kev": false,
-      "ransomware": "Unknown",
-      "epss": 0.01221,
-      "epss_percentile": 0.70402,
-      "smb_matches": [],
-      "formula_id": "smb-sa-v1",
-      "score": 37.4,
-      "score_components": {
-        "cvss": 37.2,
-        "kev": 0.0,
-        "epss": 0.2,
-        "smb": 0.0
-      },
-      "reasons": [
-        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
-        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.70. That contributes 0.2 of 20. It is a forecast, not a statement that you will be attacked.",
-        "Does not match the small-business software list, so that part contributes 0 of 15.",
-        "Total 37.4 out of 100."
-      ],
-      "summary": "CVE-2026-156281 is a critical vulnerability in the affected software. A weakness has been identified in TOTOLINK CA3000X-PoE 9.4.0cu.905. It does not match the small-business software list, so a typical shop or office may not run it.",
-      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
-      "summary_engine": "rules-v1",
-      "references": [
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://vuldb.com/cve/CVE-2026-156281"
-        },
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://vuldb.com/submit/1098800"
-        },
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://vuldb.com/vuln/462119"
-        },
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://vuldb.com/vuln/462119/cti"
-        },
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://www.appattic.com/cyber/advisories/aa-2026-007"
-        }
-      ],
-      "version_ranges": [],
-      "aliases": []
-    },
-    {
-      "id": "CVE-2026-157933",
-      "kind": "cve",
-      "cve_id": "CVE-2026-157933",
-      "title": "Hanko before 3.1.0 contains an improper authentication vulnerability in LinkAccount() that skips the email verification check for Flow API…",
-      "vendor": "",
-      "product": "",
-      "published": "2026-12-22T16:24:22.477",
-      "kev_date_added": "",
-      "description": "Hanko before 3.1.0 contains an improper authentication vulnerability in LinkAccount() that skips the email verification check for Flow API OAuth/OIDC logins. Unauthenticated attackers can sign in at a configured provider with an unverified victim email to link the identity and receive a login token for the victim's account.",
-      "cvss": 9.3,
-      "cvss_version": "4.0",
-      "severity": "CRITICAL",
-      "in_kev": false,
-      "ransomware": "Unknown",
-      "epss": 0.0097,
-      "epss_percentile": 0.6374,
-      "smb_matches": [],
-      "formula_id": "smb-sa-v1",
-      "score": 37.4,
-      "score_components": {
-        "cvss": 37.2,
-        "kev": 0.0,
-        "epss": 0.2,
-        "smb": 0.0
-      },
-      "reasons": [
-        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
-        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.64. That contributes 0.2 of 20. It is a forecast, not a statement that you will be attacked.",
-        "Does not match the small-business software list, so that part contributes 0 of 15.",
-        "Total 37.4 out of 100."
-      ],
-      "summary": "CVE-2026-157933 is a critical vulnerability in the affected software. Hanko before 3.1.0 contains an improper authentication vulnerability in LinkAccount() that skips the email verification check for Flow API OAuth/OIDC logins. It does not match the small-business software list, so a typical shop or office may not run it.",
-      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
-      "summary_engine": "rules-v1",
-      "references": [
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/teamhanko/hanko/blob/backend/v3.0.5/backend/flow_api/flow/shared/action_thirdparty_oauth.go#L87"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/teamhanko/hanko/blob/backend/v3.0.5/backend/thirdparty/linking.go#L23-L28"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/teamhanko/hanko/commit/0dfee492696c49e80e37b708c82cf705208dd9a5"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/teamhanko/hanko/pull/2885"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/teamhanko/hanko/releases/tag/backend/v3.1.0"
-        }
-      ],
-      "version_ranges": [],
-      "aliases": []
-    },
-    {
-      "id": "CVE-2026-158540",
-      "kind": "cve",
-      "cve_id": "CVE-2026-158540",
-      "title": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manip…",
-      "vendor": "",
-      "product": "",
-      "published": "2026-12-23T17:18:16.250",
-      "kev_date_added": "",
-      "description": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been made public and could be used.",
-      "cvss": 9.3,
-      "cvss_version": "4.0",
-      "severity": "CRITICAL",
-      "in_kev": false,
-      "ransomware": "Unknown",
-      "epss": 0.01124,
-      "epss_percentile": 0.68043,
-      "smb_matches": [],
-      "formula_id": "smb-sa-v1",
-      "score": 37.4,
-      "score_components": {
-        "cvss": 37.2,
-        "kev": 0.0,
-        "epss": 0.2,
-        "smb": 0.0
-      },
-      "reasons": [
-        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
-        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.68. That contributes 0.2 of 20. It is a forecast, not a statement that you will be attacked.",
-        "Does not match the small-business software list, so that part contributes 0 of 15.",
-        "Total 37.4 out of 100."
-      ],
-      "summary": "CVE-2026-158540 is a critical vulnerability in the affected software. A vulnerability was found in Tenda AC8 02.03.01.90_multi. It does not match the small-business software list, so a typical shop or office may not run it.",
-      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
-      "summary_engine": "rules-v1",
-      "references": [
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://github.com/raisecnull/Security-Research/blob/main/TENDA-AC8/setWizard-BOF.md"
-        },
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://vuldb.com/cve/CVE-2026-158540"
-        },
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://vuldb.com/submit/1144188"
-        },
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://vuldb.com/vuln/464266"
-        },
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://vuldb.com/vuln/464266/cti"
-        }
-      ],
-      "version_ranges": [],
-      "aliases": []
-    },
-    {
-      "id": "CVE-2026-158779",
-      "kind": "cve",
-      "cve_id": "CVE-2026-158779",
-      "title": "Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a default credentials vulnerability that allows unauthenticated rem…",
-      "vendor": "",
-      "product": "",
-      "published": "2026-12-23T13:18:26.270",
-      "kev_date_added": "",
-      "description": "Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a default credentials vulnerability that allows unauthenticated remote attackers to gain administrative access through the web interface. Attackers can log in with the unchanged default admin:smartgateways credentials, which stay active after commissioning without enforced password changes, to take administrative control of the gateway.",
-      "cvss": 9.3,
-      "cvss_version": "4.0",
-      "severity": "CRITICAL",
-      "in_kev": false,
-      "ransomware": "Unknown",
-      "epss": 0.01104,
-      "epss_percentile": 0.67554,
-      "smb_matches": [],
-      "formula_id": "smb-sa-v1",
-      "score": 37.4,
-      "score_components": {
-        "cvss": 37.2,
-        "kev": 0.0,
-        "epss": 0.2,
-        "smb": 0.0
-      },
-      "reasons": [
-        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
-        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.68. That contributes 0.2 of 20. It is a forecast, not a statement that you will be attacked.",
-        "Does not match the small-business software list, so that part contributes 0 of 15.",
-        "Total 37.4 out of 100."
-      ],
-      "summary": "CVE-2026-158779 is a critical vulnerability in the affected software. Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a default credentials vulnerability that allows unauthenticated remote attackers to gain administrative access through the web interface. It does not match the small-business software list, so a typical shop or office may not run it.",
-      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
-      "summary_engine": "rules-v1",
-      "references": [
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://www.smartgateways.nl"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://www.vulncheck.com/advisories/smart-gateways-smart-meter-gateway-through-2026120201-default-administrative-credentials"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://www.zeroscience.mk/#/advisories/ZSL-2026-6040"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://www.zeroscience.mk/codes/smartgateways_creds.txt"
         }
       ],
       "version_ranges": [],
@@ -2269,86 +2281,6 @@
       "aliases": []
     },
     {
-      "id": "news-a47d002bb0a2",
-      "kind": "news",
-      "cve_id": null,
-      "title": "Game marketplace itch.io discloses data breach affecting early users",
-      "vendor": "",
-      "product": "",
-      "published": "2026-12-23T08:54:39-05:00",
-      "description": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
-      "source": "BleepingComputer",
-      "cvss": null,
-      "severity": null,
-      "in_kev": false,
-      "epss": null,
-      "smb_matches": [],
-      "formula_id": "news-relevance-v1",
-      "score": 10.0,
-      "score_components": {
-        "smb": 0.0,
-        "urgency": 10.0
-      },
-      "reasons": [
-        "This is a news headline, so it does not use the CVE impact formula. Relevance is capped at 20.",
-        "Does not mention the small-business software list: 0 of 10.",
-        "Uses the urgency term 'data breach': 10.0 of 10.",
-        "Total 10.0 out of 20 on the news scale."
-      ],
-      "summary": "Headline from BleepingComputer: Game marketplace itch.io discloses data breach affecting early users. This is a news item from a third party. It is not a finding on your network, and this project has not verified the article.",
-      "what_to_do": "Read it only if it names software you use. It did not match the small-business list.",
-      "summary_engine": "rules-v1",
-      "references": [
-        {
-          "label": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
-        }
-      ],
-      "version_ranges": [],
-      "aliases": []
-    },
-    {
-      "id": "news-4458228db716",
-      "kind": "news",
-      "cve_id": null,
-      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-      "vendor": "",
-      "product": "",
-      "published": "2026-12-23T10:00:10-05:00",
-      "description": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
-      "source": "BleepingComputer",
-      "cvss": null,
-      "severity": null,
-      "in_kev": false,
-      "epss": null,
-      "smb_matches": [
-        "Fortinet"
-      ],
-      "formula_id": "news-relevance-v1",
-      "score": 10.0,
-      "score_components": {
-        "smb": 10.0,
-        "urgency": 0.0
-      },
-      "reasons": [
-        "This is a news headline, so it does not use the CVE impact formula. Relevance is capped at 20.",
-        "Mentions software on the small-business list (Fortinet): 10.0 of 10.",
-        "No ransomware, zero-day, or active-exploitation wording: 0 of 10.",
-        "Total 10.0 out of 20 on the news scale."
-      ],
-      "summary": "Headline from BleepingComputer: InfraTrust warns of exploited network device flaws, AI-powered attacks. This is a news item from a third party. It is not a finding on your network, and this project has not verified the article.",
-      "what_to_do": "If you use Fortinet, read the article and ask whoever looks after your IT whether you need to patch or change a setting.",
-      "summary_engine": "rules-v1",
-      "references": [
-        {
-          "label": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/"
-        }
-      ],
-      "version_ranges": [],
-      "aliases": []
-    },
-    {
       "id": "news-7bc89b367315",
       "kind": "news",
       "cve_id": null,
@@ -2464,6 +2396,88 @@
         {
           "label": "The Hacker News",
           "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+        }
+      ],
+      "version_ranges": [],
+      "aliases": []
+    },
+    {
+      "id": "news-149133e2d413",
+      "kind": "news",
+      "cve_id": null,
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "vendor": "",
+      "product": "",
+      "published": "2026-12-24T05:50:25-05:00",
+      "description": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+      "source": "BleepingComputer",
+      "cvss": null,
+      "severity": null,
+      "in_kev": false,
+      "epss": null,
+      "smb_matches": [
+        "Windows"
+      ],
+      "formula_id": "news-relevance-v1",
+      "score": 10.0,
+      "score_components": {
+        "smb": 10.0,
+        "urgency": 0.0
+      },
+      "reasons": [
+        "This is a news headline, so it does not use the CVE impact formula. Relevance is capped at 20.",
+        "Mentions software on the small-business list (Windows): 10.0 of 10.",
+        "No ransomware, zero-day, or active-exploitation wording: 0 of 10.",
+        "Total 10.0 out of 20 on the news scale."
+      ],
+      "summary": "Headline from BleepingComputer: Microsoft shares mitigations for unpatched Windows SMB flaw. This is a news item from a third party. It is not a finding on your network, and this project has not verified the article.",
+      "what_to_do": "If you use Windows, read the article and ask whoever looks after your IT whether you need to patch or change a setting.",
+      "summary_engine": "rules-v1",
+      "references": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+        }
+      ],
+      "version_ranges": [],
+      "aliases": []
+    },
+    {
+      "id": "news-4ec7d1bac5d1",
+      "kind": "news",
+      "cve_id": null,
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "vendor": "",
+      "product": "",
+      "published": "2026-12-22T23:01:20+05:30",
+      "description": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
+      "source": "The Hacker News",
+      "cvss": null,
+      "severity": null,
+      "in_kev": false,
+      "epss": null,
+      "smb_matches": [
+        "Microsoft 365 / Exchange"
+      ],
+      "formula_id": "news-relevance-v1",
+      "score": 10.0,
+      "score_components": {
+        "smb": 10.0,
+        "urgency": 0.0
+      },
+      "reasons": [
+        "This is a news headline, so it does not use the CVE impact formula. Relevance is capped at 20.",
+        "Mentions software on the small-business list (Microsoft 365 / Exchange): 10.0 of 10.",
+        "No ransomware, zero-day, or active-exploitation wording: 0 of 10.",
+        "Total 10.0 out of 20 on the news scale."
+      ],
+      "summary": "Headline from The Hacker News: New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA. This is a news item from a third party. It is not a finding on your network, and this project has not verified the article.",
+      "what_to_do": "If you use Microsoft 365 / Exchange, read the article and ask whoever looks after your IT whether you need to patch or change a setting.",
+      "summary_engine": "rules-v1",
+      "references": [
+        {
+          "label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
         }
       ],
       "version_ranges": [],
