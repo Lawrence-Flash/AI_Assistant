@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T12:51:47.373907+00:00",
+  "generated_at": "2027-01-02T11:31:11.540072+00:00",
   "mode": "live",
   "formula": {
     "id": "smb-sa-v1",
@@ -18,13 +18,13 @@
     }
   },
   "counts": {
-    "catalog_cves": 2117,
+    "catalog_cves": 2182,
     "brief_items": 48,
     "brief_cves": 40,
     "brief_news": 8,
     "kev": 1883,
-    "nvd": 235,
-    "epss": 219
+    "nvd": 300,
+    "epss": 304
   },
   "warnings": [],
   "sources": [
@@ -75,7 +75,7 @@
       "in_kev": true,
       "ransomware": "Unknown",
       "epss": 0.03891,
-      "epss_percentile": 0.90877,
+      "epss_percentile": 0.90886,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 62.6,
@@ -300,7 +300,7 @@
       "in_kev": true,
       "ransomware": "Unknown",
       "epss": 0.37377,
-      "epss_percentile": 0.98614,
+      "epss_percentile": 0.98616,
       "smb_matches": [
         "Microsoft 365 / Exchange"
       ],
@@ -502,7 +502,7 @@
       "in_kev": true,
       "ransomware": "Unknown",
       "epss": 0.12421,
-      "epss_percentile": 0.96459,
+      "epss_percentile": 0.96461,
       "smb_matches": [
         "Fortinet"
       ],
@@ -624,7 +624,7 @@
       "in_kev": true,
       "ransomware": "Unknown",
       "epss": 0.80107,
-      "epss_percentile": 0.99628,
+      "epss_percentile": 0.99629,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 41.0,
@@ -664,7 +664,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.00957,
-      "epss_percentile": 0.63434,
+      "epss_percentile": 0.63463,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 40.2,
@@ -725,7 +725,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.02153,
-      "epss_percentile": 0.83292,
+      "epss_percentile": 0.83307,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 39.6,
@@ -785,8 +785,8 @@
       "severity": "CRITICAL",
       "in_kev": false,
       "ransomware": "Unknown",
-      "epss": 0.01019,
-      "epss_percentile": 0.65316,
+      "epss": 0.0095,
+      "epss_percentile": 0.6325,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 39.4,
@@ -799,7 +799,7 @@
       "reasons": [
         "CVSS 9.8 (3.1, CRITICAL) contributes 39.2 of 40.",
         "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.65. That contributes 0.2 of 20. It is a forecast, not a statement that you will be attacked.",
+        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.63. That contributes 0.2 of 20. It is a forecast, not a statement that you will be attacked.",
         "Does not match the small-business software list, so that part contributes 0 of 15.",
         "Total 39.4 out of 100."
       ],
@@ -818,6 +818,67 @@
         {
           "label": "416baaa9-dc9f-4396-8d5f-8c081fb06d67",
           "url": "https://git.kernel.org/stable/c/f5d2ceef921758c12d27c5d3ba11dc3fe323862b"
+        }
+      ],
+      "version_ranges": [],
+      "aliases": []
+    },
+    {
+      "id": "CVE-2026-156503",
+      "kind": "cve",
+      "cve_id": "CVE-2026-156503",
+      "title": "The TranslatePress – Translate Multilingual sites with AI Translation plugin for WordPress is vulnerable to Sensitive Information Exposure…",
+      "vendor": "",
+      "product": "",
+      "published": "2027-01-01T20:18:34.843",
+      "kev_date_added": "",
+      "description": "The TranslatePress – Translate Multilingual sites with AI Translation plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 3.4.3 via the 'language' parameter of trp-ajax.php. This is due to password reset emails being stored in the translation dictionary when the wp-login.php check in the wp_mail_filter function is evaded, and to an SQL comment injection that exposes every dictionary row. This makes it possible for unauthenticated attackers…",
+      "cvss": 9.8,
+      "cvss_version": "3.1",
+      "severity": "CRITICAL",
+      "in_kev": false,
+      "ransomware": "Unknown",
+      "epss": null,
+      "epss_percentile": null,
+      "smb_matches": [],
+      "formula_id": "smb-sa-v1",
+      "score": 39.2,
+      "score_components": {
+        "cvss": 39.2,
+        "kev": 0.0,
+        "epss": 0.0,
+        "smb": 0.0
+      },
+      "reasons": [
+        "CVSS 9.8 (3.1, CRITICAL) contributes 39.2 of 40.",
+        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
+        "No EPSS score was available for this entry, so that part contributes 0 of 20.",
+        "Does not match the small-business software list, so that part contributes 0 of 15.",
+        "Total 39.2 out of 100."
+      ],
+      "summary": "CVE-2026-156503 is a critical vulnerability in the affected software. The TranslatePress – Translate Multilingual sites with AI Translation plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 3.4.3 via the 'language' parameter of trp-ajax.php. It does not match the small-business software list, so a typical shop or office may not run it.",
+      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
+      "summary_engine": "rules-v1",
+      "references": [
+        {
+          "label": "security@wordfence.com",
+          "url": "https://plugins.trac.wordpress.org/browser/translatepress-multilingual/tags/3.4.3/includes/class-translation-render.php#L2609"
+        },
+        {
+          "label": "security@wordfence.com",
+          "url": "https://plugins.trac.wordpress.org/browser/translatepress-multilingual/tags/3.4.3/includes/class-translation-render.php#L2656"
+        },
+        {
+          "label": "security@wordfence.com",
+          "url": "https://plugins.trac.wordpress.org/browser/translatepress-multilingual/tags/3.4.3/includes/class-translation-render.php#L93"
+        },
+        {
+          "label": "security@wordfence.com",
+          "url": "https://plugins.trac.wordpress.org/browser/translatepress-multilingual/tags/3.4.3/includes/external-functions.php#L148"
+        },
+        {
+          "label": "security@wordfence.com",
+          "url": "https://plugins.trac.wordpress.org/browser/translatepress-multilingual/tags/3.4.3/includes/trp-ajax.php#L264"
         }
       ],
       "version_ranges": [],
@@ -888,7 +949,7 @@
       "in_kev": true,
       "ransomware": "Unknown",
       "epss": 0.69528,
-      "epss_percentile": 0.99394,
+      "epss_percentile": 0.99395,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 38.9,
@@ -928,7 +989,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.03661,
-      "epss_percentile": 0.90315,
+      "epss_percentile": 0.90325,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.9,
@@ -989,7 +1050,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.03737,
-      "epss_percentile": 0.90511,
+      "epss_percentile": 0.9052,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.9,
@@ -1050,7 +1111,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.02854,
-      "epss_percentile": 0.87586,
+      "epss_percentile": 0.87597,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.8,
@@ -1111,7 +1172,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.03084,
-      "epss_percentile": 0.88504,
+      "epss_percentile": 0.88515,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.8,
@@ -1157,6 +1218,67 @@
       "aliases": []
     },
     {
+      "id": "CVE-2026-162960",
+      "kind": "cve",
+      "cve_id": "CVE-2026-162960",
+      "title": "A security vulnerability has been detected in Linksys RE6700 1.2.07.001. Affected is the function systemCommand/pingstart in the library mo…",
+      "vendor": "",
+      "product": "",
+      "published": "2026-12-31T23:18:16.320",
+      "kev_date_added": "",
+      "description": "A security vulnerability has been detected in Linksys RE6700 1.2.07.001. Affected is the function systemCommand/pingstart in the library mod_form.so. The manipulation of the argument command/ping_times/ping_size leads to os command injection. Remote exploitation of the attack is possible. The exploit has been disclosed publicly and may be used.",
+      "cvss": 9.3,
+      "cvss_version": "4.0",
+      "severity": "CRITICAL",
+      "in_kev": false,
+      "ransomware": "Unknown",
+      "epss": 0.02892,
+      "epss_percentile": 0.87767,
+      "smb_matches": [],
+      "formula_id": "smb-sa-v1",
+      "score": 37.8,
+      "score_components": {
+        "cvss": 37.2,
+        "kev": 0.0,
+        "epss": 0.6,
+        "smb": 0.0
+      },
+      "reasons": [
+        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
+        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
+        "EPSS 0.03 means FIRST estimates about a 3% probability of exploitation activity in the next 30 days, percentile 0.88. That contributes 0.6 of 20. It is a forecast, not a statement that you will be attacked.",
+        "Does not match the small-business software list, so that part contributes 0 of 15.",
+        "Total 37.8 out of 100."
+      ],
+      "summary": "CVE-2026-162960 is a critical vulnerability in the affected software. A security vulnerability has been detected in Linksys RE6700 1.2.07.001. It does not match the small-business software list, so a typical shop or office may not run it.",
+      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
+      "summary_engine": "rules-v1",
+      "references": [
+        {
+          "label": "cna@vuldb.com",
+          "url": "https://github.com/0d000721999/evc1/issues/5"
+        },
+        {
+          "label": "cna@vuldb.com",
+          "url": "https://vuldb.com/cve/CVE-2026-162960"
+        },
+        {
+          "label": "cna@vuldb.com",
+          "url": "https://vuldb.com/submit/1174296"
+        },
+        {
+          "label": "cna@vuldb.com",
+          "url": "https://vuldb.com/vuln/468006"
+        },
+        {
+          "label": "cna@vuldb.com",
+          "url": "https://vuldb.com/vuln/468006/cti"
+        }
+      ],
+      "version_ranges": [],
+      "aliases": []
+    },
+    {
       "id": "CVE-2026-162910",
       "kind": "cve",
       "cve_id": "CVE-2026-162910",
@@ -1172,7 +1294,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.00673,
-      "epss_percentile": 0.53715,
+      "epss_percentile": 0.53741,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.7,
@@ -1218,6 +1340,67 @@
       "aliases": []
     },
     {
+      "id": "CVE-2026-163464",
+      "kind": "cve",
+      "cve_id": "CVE-2026-163464",
+      "title": "Guaardvark before 3.6.0 contains a missing authentication vulnerability that allows unauthenticated remote attackers to reach POST /api/swa…",
+      "vendor": "",
+      "product": "",
+      "published": "2026-12-31T13:17:53.717",
+      "kev_date_added": "",
+      "description": "Guaardvark before 3.6.0 contains a missing authentication vulnerability that allows unauthenticated remote attackers to reach POST /api/swarm/launch because auth_guard.py omits it from protected route lists. Attackers can submit a plan that swarm coding agents execute with permission prompts disabled, achieving remote code execution as the Guaardvark user.",
+      "cvss": 9.3,
+      "cvss_version": "4.0",
+      "severity": "CRITICAL",
+      "in_kev": false,
+      "ransomware": "Unknown",
+      "epss": 0.01589,
+      "epss_percentile": 0.77213,
+      "smb_matches": [],
+      "formula_id": "smb-sa-v1",
+      "score": 37.5,
+      "score_components": {
+        "cvss": 37.2,
+        "kev": 0.0,
+        "epss": 0.3,
+        "smb": 0.0
+      },
+      "reasons": [
+        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
+        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
+        "EPSS 0.02 means FIRST estimates about a 2% probability of exploitation activity in the next 30 days, percentile 0.77. That contributes 0.3 of 20. It is a forecast, not a statement that you will be attacked.",
+        "Does not match the small-business software list, so that part contributes 0 of 15.",
+        "Total 37.5 out of 100."
+      ],
+      "summary": "CVE-2026-163464 is a critical vulnerability in the affected software. Guaardvark before 3.6.0 contains a missing authentication vulnerability that allows unauthenticated remote attackers to reach POST /api/swarm/launch because auth_guard.py omits it from protected route lists. It does not match the small-business software list, so a typical shop or office may not run it.",
+      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
+      "summary_engine": "rules-v1",
+      "references": [
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/guaardvark/guaardvark/blob/v3.5.2/backend/api/swarm_api.py#L223-L233"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/guaardvark/guaardvark/blob/v3.5.2/backend/utils/auth_guard.py#L256-L270"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/guaardvark/guaardvark/commit/2d7742d7337b6b4d451e92efff34c85b0d31a111"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/guaardvark/guaardvark/releases/tag/v3.6.0"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/guaardvark/guaardvark/security/advisories/GHSA-r8wc-h9f9-7fj8"
+        }
+      ],
+      "version_ranges": [],
+      "aliases": []
+    },
+    {
       "id": "CVE-2022-51038",
       "kind": "cve",
       "cve_id": "CVE-2022-51038",
@@ -1233,7 +1416,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.00832,
-      "epss_percentile": 0.59544,
+      "epss_percentile": 0.5957,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.4,
@@ -1294,7 +1477,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.00893,
-      "epss_percentile": 0.61414,
+      "epss_percentile": 0.61444,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.4,
@@ -1355,7 +1538,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.00859,
-      "epss_percentile": 0.60427,
+      "epss_percentile": 0.60452,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.4,
@@ -1416,7 +1599,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.01064,
-      "epss_percentile": 0.66621,
+      "epss_percentile": 0.66649,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.4,
@@ -1477,7 +1660,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.00814,
-      "epss_percentile": 0.58939,
+      "epss_percentile": 0.58965,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.4,
@@ -1538,7 +1721,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.00925,
-      "epss_percentile": 0.62384,
+      "epss_percentile": 0.62414,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.4,
@@ -1599,7 +1782,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.0106,
-      "epss_percentile": 0.66506,
+      "epss_percentile": 0.66535,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.4,
@@ -1656,7 +1839,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.00823,
-      "epss_percentile": 0.5926,
+      "epss_percentile": 0.59284,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.4,
@@ -1717,7 +1900,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.00938,
-      "epss_percentile": 0.62861,
+      "epss_percentile": 0.62888,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.4,
@@ -1763,6 +1946,67 @@
       "aliases": []
     },
     {
+      "id": "CVE-2026-162896",
+      "kind": "cve",
+      "cve_id": "CVE-2026-162896",
+      "title": "OAuth2 Proxy 7.5.1 before 7.15.5 contains an authentication bypass vulnerability that allows unauthenticated attackers to reach protected r…",
+      "vendor": "",
+      "product": "",
+      "published": "2026-12-31T03:18:12.383",
+      "kev_date_added": "",
+      "description": "OAuth2 Proxy 7.5.1 before 7.15.5 contains an authentication bypass vulnerability that allows unauthenticated attackers to reach protected resources by exploiting inconsistent skip-auth path interpretation in isAllowedPath() and GetRequestPath(). Attackers can send paths with encoded dot segments, leading double slashes, or servlet matrix parameters that match --skip-auth-route or --skip-auth-regex exemptions while downstream components resolve them to protected resources.",
+      "cvss": 9.3,
+      "cvss_version": "4.0",
+      "severity": "CRITICAL",
+      "in_kev": false,
+      "ransomware": "Unknown",
+      "epss": 0.00877,
+      "epss_percentile": 0.61002,
+      "smb_matches": [],
+      "formula_id": "smb-sa-v1",
+      "score": 37.4,
+      "score_components": {
+        "cvss": 37.2,
+        "kev": 0.0,
+        "epss": 0.2,
+        "smb": 0.0
+      },
+      "reasons": [
+        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
+        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
+        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.61. That contributes 0.2 of 20. It is a forecast, not a statement that you will be attacked.",
+        "Does not match the small-business software list, so that part contributes 0 of 15.",
+        "Total 37.4 out of 100."
+      ],
+      "summary": "CVE-2026-162896 is a critical vulnerability in the affected software. OAuth2 Proxy 7.5.1 before 7.15.5 contains an authentication bypass vulnerability that allows unauthenticated attackers to reach protected resources by exploiting inconsistent skip-auth path interpretation in isAllowedPath() and GetRequestPath(). It does not match the small-business software list, so a typical shop or office may not run it.",
+      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
+      "summary_engine": "rules-v1",
+      "references": [
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/oauth2-proxy/oauth2-proxy/blob/v7.15.4/oauthproxy.go#L598-L616"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/oauth2-proxy/oauth2-proxy/blob/v7.15.4/pkg/requests/util/util.go#L51-L61"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/oauth2-proxy/oauth2-proxy/commit/bea3f04bf87b93f5354f392fe2216a88e6031350"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/oauth2-proxy/oauth2-proxy/releases/tag/v7.15.5"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/oauth2-proxy/oauth2-proxy/security/advisories/GHSA-63jm-59jj-478j"
+        }
+      ],
+      "version_ranges": [],
+      "aliases": []
+    },
+    {
       "id": "CVE-2026-162911",
       "kind": "cve",
       "cve_id": "CVE-2026-162911",
@@ -1778,7 +2022,7 @@
       "in_kev": false,
       "ransomware": "Unknown",
       "epss": 0.012,
-      "epss_percentile": 0.70021,
+      "epss_percentile": 0.70045,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
       "score": 37.4,
@@ -1824,307 +2068,6 @@
       "aliases": []
     },
     {
-      "id": "CVE-2026-162574",
-      "kind": "cve",
-      "cve_id": "CVE-2026-162574",
-      "title": "Craftplan before 0.6.2 contains an incorrect privilege assignment vulnerability that allows unauthenticated attackers to create administrat…",
-      "vendor": "",
-      "product": "",
-      "published": "2026-12-30T16:19:23.837",
-      "kev_date_added": "",
-      "description": "Craftplan before 0.6.2 contains an incorrect privilege assignment vulnerability that allows unauthenticated attackers to create administrator accounts by supplying an unconstrained role argument during registration. Attackers can submit user[role]=admin in a POST to /auth/user/password/register, sign in without email confirmation, and read or modify users, settings and business records.",
-      "cvss": 9.3,
-      "cvss_version": "4.0",
-      "severity": "CRITICAL",
-      "in_kev": false,
-      "ransomware": "Unknown",
-      "epss": 0.00611,
-      "epss_percentile": 0.5065,
-      "smb_matches": [],
-      "formula_id": "smb-sa-v1",
-      "score": 37.3,
-      "score_components": {
-        "cvss": 37.2,
-        "kev": 0.0,
-        "epss": 0.1,
-        "smb": 0.0
-      },
-      "reasons": [
-        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
-        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.51. That contributes 0.1 of 20. It is a forecast, not a statement that you will be attacked.",
-        "Does not match the small-business software list, so that part contributes 0 of 15.",
-        "Total 37.3 out of 100."
-      ],
-      "summary": "CVE-2026-162574 is a critical vulnerability in the affected software. Craftplan before 0.6.2 contains an incorrect privilege assignment vulnerability that allows unauthenticated attackers to create administrator accounts by supplying an unconstrained role argument during registration. It does not match the small-business software list, so a typical shop or office may not run it.",
-      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
-      "summary_engine": "rules-v1",
-      "references": [
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/puemos/craftplan/blob/v0.6.1/lib/craftplan/accounts/user.ex#L158-L185"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/puemos/craftplan/commit/4c31c1228c42cfb504de998e867f9f8200e248fd"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/puemos/craftplan/pull/35"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/puemos/craftplan/releases/tag/v0.6.2"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://www.vulncheck.com/advisories/craftplan-before-0.6.2-privilege-escalation-via-role-parameter-in-registration"
-        }
-      ],
-      "version_ranges": [],
-      "aliases": []
-    },
-    {
-      "id": "CVE-2026-162819",
-      "kind": "cve",
-      "cve_id": "CVE-2026-162819",
-      "title": "BaaRai ARTEX 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to execute server-side JavaScript in the panel proc…",
-      "vendor": "",
-      "product": "",
-      "published": "2026-12-31T01:18:21.077",
-      "kev_date_added": "",
-      "description": "BaaRai ARTEX 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to execute server-side JavaScript in the panel process by abusing unfiltered shared-browser Playwright MCP tools. Attacker-influenced target content can prompt-inject agents into calling browser_run_code_unsafe, browser_file_upload or browser_drop to access other engagements' workspaces, browser profiles and audit data.",
-      "cvss": 9.3,
-      "cvss_version": "4.0",
-      "severity": "CRITICAL",
-      "in_kev": false,
-      "ransomware": "Unknown",
-      "epss": 0.00552,
-      "epss_percentile": 0.47445,
-      "smb_matches": [],
-      "formula_id": "smb-sa-v1",
-      "score": 37.3,
-      "score_components": {
-        "cvss": 37.2,
-        "kev": 0.0,
-        "epss": 0.1,
-        "smb": 0.0
-      },
-      "reasons": [
-        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
-        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.47. That contributes 0.1 of 20. It is a forecast, not a statement that you will be attacked.",
-        "Does not match the small-business software list, so that part contributes 0 of 15.",
-        "Total 37.3 out of 100."
-      ],
-      "summary": "CVE-2026-162819 is a critical vulnerability in the affected software. BaaRai ARTEX 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to execute server-side JavaScript in the panel process by abusing unfiltered shared-browser Playwright MCP tools. It does not match the small-business software list, so a typical shop or office may not run it.",
-      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
-      "summary_engine": "rules-v1",
-      "references": [
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/BaaRai/ARTEX/commit/64b5e5dee50bf027015aaad75b4380ca17df086b"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/BaaRai/ARTEX/releases/tag/v0.7.3"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-gm49-hfpg-94jq"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://www.vulncheck.com/advisories/baarai-artex-0.7.2-sandbox-escape-via-shared-browser-playwright-mcp-tools"
-        }
-      ],
-      "version_ranges": [],
-      "aliases": []
-    },
-    {
-      "id": "CVE-2026-162896",
-      "kind": "cve",
-      "cve_id": "CVE-2026-162896",
-      "title": "OAuth2 Proxy 7.5.1 before 7.15.5 contains an authentication bypass vulnerability that allows unauthenticated attackers to reach protected r…",
-      "vendor": "",
-      "product": "",
-      "published": "2026-12-31T03:18:12.383",
-      "kev_date_added": "",
-      "description": "OAuth2 Proxy 7.5.1 before 7.15.5 contains an authentication bypass vulnerability that allows unauthenticated attackers to reach protected resources by exploiting inconsistent skip-auth path interpretation in isAllowedPath() and GetRequestPath(). Attackers can send paths with encoded dot segments, leading double slashes, or servlet matrix parameters that match --skip-auth-route or --skip-auth-regex exemptions while downstream components resolve them to protected resources.",
-      "cvss": 9.3,
-      "cvss_version": "4.0",
-      "severity": "CRITICAL",
-      "in_kev": false,
-      "ransomware": "Unknown",
-      "epss": 0.00672,
-      "epss_percentile": 0.53689,
-      "smb_matches": [],
-      "formula_id": "smb-sa-v1",
-      "score": 37.3,
-      "score_components": {
-        "cvss": 37.2,
-        "kev": 0.0,
-        "epss": 0.1,
-        "smb": 0.0
-      },
-      "reasons": [
-        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
-        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.54. That contributes 0.1 of 20. It is a forecast, not a statement that you will be attacked.",
-        "Does not match the small-business software list, so that part contributes 0 of 15.",
-        "Total 37.3 out of 100."
-      ],
-      "summary": "CVE-2026-162896 is a critical vulnerability in the affected software. OAuth2 Proxy 7.5.1 before 7.15.5 contains an authentication bypass vulnerability that allows unauthenticated attackers to reach protected resources by exploiting inconsistent skip-auth path interpretation in isAllowedPath() and GetRequestPath(). It does not match the small-business software list, so a typical shop or office may not run it.",
-      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
-      "summary_engine": "rules-v1",
-      "references": [
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/oauth2-proxy/oauth2-proxy/blob/v7.15.4/oauthproxy.go#L598-L616"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/oauth2-proxy/oauth2-proxy/blob/v7.15.4/pkg/requests/util/util.go#L51-L61"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/oauth2-proxy/oauth2-proxy/commit/bea3f04bf87b93f5354f392fe2216a88e6031350"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/oauth2-proxy/oauth2-proxy/releases/tag/v7.15.5"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/oauth2-proxy/oauth2-proxy/security/advisories/GHSA-63jm-59jj-478j"
-        }
-      ],
-      "version_ranges": [],
-      "aliases": []
-    },
-    {
-      "id": "CVE-2026-162960",
-      "kind": "cve",
-      "cve_id": "CVE-2026-162960",
-      "title": "A security vulnerability has been detected in Linksys RE6700 1.2.07.001. Affected is the function systemCommand/pingstart in the library mo…",
-      "vendor": "",
-      "product": "",
-      "published": "2026-12-31T23:18:16.320",
-      "kev_date_added": "",
-      "description": "A security vulnerability has been detected in Linksys RE6700 1.2.07.001. Affected is the function systemCommand/pingstart in the library mod_form.so. The manipulation of the argument command/ping_times/ping_size leads to os command injection. Remote exploitation of the attack is possible. The exploit has been disclosed publicly and may be used.",
-      "cvss": 9.3,
-      "cvss_version": "4.0",
-      "severity": "CRITICAL",
-      "in_kev": false,
-      "ransomware": "Unknown",
-      "epss": null,
-      "epss_percentile": null,
-      "smb_matches": [],
-      "formula_id": "smb-sa-v1",
-      "score": 37.2,
-      "score_components": {
-        "cvss": 37.2,
-        "kev": 0.0,
-        "epss": 0.0,
-        "smb": 0.0
-      },
-      "reasons": [
-        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
-        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "No EPSS score was available for this entry, so that part contributes 0 of 20.",
-        "Does not match the small-business software list, so that part contributes 0 of 15.",
-        "Total 37.2 out of 100."
-      ],
-      "summary": "CVE-2026-162960 is a critical vulnerability in the affected software. A security vulnerability has been detected in Linksys RE6700 1.2.07.001. It does not match the small-business software list, so a typical shop or office may not run it.",
-      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
-      "summary_engine": "rules-v1",
-      "references": [
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://github.com/0d000721999/evc1/issues/5"
-        },
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://vuldb.com/cve/CVE-2026-162960"
-        },
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://vuldb.com/submit/1174296"
-        },
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://vuldb.com/vuln/468006"
-        },
-        {
-          "label": "cna@vuldb.com",
-          "url": "https://vuldb.com/vuln/468006/cti"
-        }
-      ],
-      "version_ranges": [],
-      "aliases": []
-    },
-    {
-      "id": "CVE-2026-163464",
-      "kind": "cve",
-      "cve_id": "CVE-2026-163464",
-      "title": "Guaardvark before 3.6.0 contains a missing authentication vulnerability that allows unauthenticated remote attackers to reach POST /api/swa…",
-      "vendor": "",
-      "product": "",
-      "published": "2026-12-31T13:17:53.717",
-      "kev_date_added": "",
-      "description": "Guaardvark before 3.6.0 contains a missing authentication vulnerability that allows unauthenticated remote attackers to reach POST /api/swarm/launch because auth_guard.py omits it from protected route lists. Attackers can submit a plan that swarm coding agents execute with permission prompts disabled, achieving remote code execution as the Guaardvark user.",
-      "cvss": 9.3,
-      "cvss_version": "4.0",
-      "severity": "CRITICAL",
-      "in_kev": false,
-      "ransomware": "Unknown",
-      "epss": null,
-      "epss_percentile": null,
-      "smb_matches": [],
-      "formula_id": "smb-sa-v1",
-      "score": 37.2,
-      "score_components": {
-        "cvss": 37.2,
-        "kev": 0.0,
-        "epss": 0.0,
-        "smb": 0.0
-      },
-      "reasons": [
-        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
-        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "No EPSS score was available for this entry, so that part contributes 0 of 20.",
-        "Does not match the small-business software list, so that part contributes 0 of 15.",
-        "Total 37.2 out of 100."
-      ],
-      "summary": "CVE-2026-163464 is a critical vulnerability in the affected software. Guaardvark before 3.6.0 contains a missing authentication vulnerability that allows unauthenticated remote attackers to reach POST /api/swarm/launch because auth_guard.py omits it from protected route lists. It does not match the small-business software list, so a typical shop or office may not run it.",
-      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
-      "summary_engine": "rules-v1",
-      "references": [
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/guaardvark/guaardvark/blob/v3.5.2/backend/api/swarm_api.py#L223-L233"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/guaardvark/guaardvark/blob/v3.5.2/backend/utils/auth_guard.py#L256-L270"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/guaardvark/guaardvark/commit/2d7742d7337b6b4d451e92efff34c85b0d31a111"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/guaardvark/guaardvark/releases/tag/v3.6.0"
-        },
-        {
-          "label": "disclosure@vulncheck.com",
-          "url": "https://github.com/guaardvark/guaardvark/security/advisories/GHSA-r8wc-h9f9-7fj8"
-        }
-      ],
-      "version_ranges": [],
-      "aliases": []
-    },
-    {
       "id": "CVE-2026-163465",
       "kind": "cve",
       "cve_id": "CVE-2026-163465",
@@ -2139,23 +2082,23 @@
       "severity": "CRITICAL",
       "in_kev": false,
       "ransomware": "Unknown",
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.01209,
+      "epss_percentile": 0.70258,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
-      "score": 37.2,
+      "score": 37.4,
       "score_components": {
         "cvss": 37.2,
         "kev": 0.0,
-        "epss": 0.0,
+        "epss": 0.2,
         "smb": 0.0
       },
       "reasons": [
         "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
         "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "No EPSS score was available for this entry, so that part contributes 0 of 20.",
+        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.70. That contributes 0.2 of 20. It is a forecast, not a statement that you will be attacked.",
         "Does not match the small-business software list, so that part contributes 0 of 15.",
-        "Total 37.2 out of 100."
+        "Total 37.4 out of 100."
       ],
       "summary": "CVE-2026-163465 is a critical vulnerability in the affected software. Guaardvark before 3.7.0 contains a missing authentication vulnerability in plugin control routes of backend/api/plugins_api.py because /api/plugins is absent from the auth_guard protected prefix lists. It does not match the small-business software list, so a typical shop or office may not run it.",
       "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
@@ -2200,23 +2143,23 @@
       "severity": "CRITICAL",
       "in_kev": false,
       "ransomware": "Unknown",
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.01009,
+      "epss_percentile": 0.65064,
       "smb_matches": [],
       "formula_id": "smb-sa-v1",
-      "score": 37.2,
+      "score": 37.4,
       "score_components": {
         "cvss": 37.2,
         "kev": 0.0,
-        "epss": 0.0,
+        "epss": 0.2,
         "smb": 0.0
       },
       "reasons": [
         "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
         "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
-        "No EPSS score was available for this entry, so that part contributes 0 of 20.",
+        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.65. That contributes 0.2 of 20. It is a forecast, not a statement that you will be attacked.",
         "Does not match the small-business software list, so that part contributes 0 of 15.",
-        "Total 37.2 out of 100."
+        "Total 37.4 out of 100."
       ],
       "summary": "CVE-2026-163473 is a critical vulnerability in the affected software. Stormkit before 2026.09.29.1 contains a missing authentication vulnerability in the GET /admin/git/github/callback handler that only validates a JWT state token also issued to anonymous visitors. It does not match the small-business software list, so a typical shop or office may not run it.",
       "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
@@ -2247,41 +2190,61 @@
       "aliases": []
     },
     {
-      "id": "news-b06e0d093626",
-      "kind": "news",
-      "cve_id": null,
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "id": "CVE-2026-163474",
+      "kind": "cve",
+      "cve_id": "CVE-2026-163474",
+      "title": "Stormkit before 2026.09.28.1 contains a missing authentication vulnerability in handlerInboundWebhooks() that allows unauthenticated attack…",
       "vendor": "",
       "product": "",
-      "published": "2026-12-25T23:58:52+05:30",
-      "description": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
-      "source": "The Hacker News",
-      "cvss": null,
-      "severity": null,
+      "published": "2026-12-31T13:17:56.210",
+      "kev_date_added": "",
+      "description": "Stormkit before 2026.09.28.1 contains a missing authentication vulnerability in handlerInboundWebhooks() that allows unauthenticated attackers to trigger deployments by sending unsigned Git provider webhooks. Attackers knowing a connected repository name can forge pull request payloads pointing to attacker-controlled repositories, running build scripts with environment variables and Git access tokens exposed.",
+      "cvss": 9.3,
+      "cvss_version": "4.0",
+      "severity": "CRITICAL",
       "in_kev": false,
-      "epss": null,
-      "smb_matches": [
-        "WordPress"
-      ],
-      "formula_id": "news-relevance-v1",
-      "score": 10.0,
+      "ransomware": "Unknown",
+      "epss": 0.01009,
+      "epss_percentile": 0.65064,
+      "smb_matches": [],
+      "formula_id": "smb-sa-v1",
+      "score": 37.4,
       "score_components": {
-        "smb": 10.0,
-        "urgency": 0.0
+        "cvss": 37.2,
+        "kev": 0.0,
+        "epss": 0.2,
+        "smb": 0.0
       },
       "reasons": [
-        "This is a news headline, so it does not use the CVE impact formula. Relevance is capped at 20.",
-        "Mentions software on the small-business list (WordPress): 10.0 of 10.",
-        "No ransomware, zero-day, or active-exploitation wording: 0 of 10.",
-        "Total 10.0 out of 20 on the news scale."
+        "CVSS 9.3 (4.0, CRITICAL) contributes 37.2 of 40.",
+        "Not listed in the CISA KEV catalog, so that part contributes 0 of 25.",
+        "EPSS 0.01 means FIRST estimates about a 1% probability of exploitation activity in the next 30 days, percentile 0.65. That contributes 0.2 of 20. It is a forecast, not a statement that you will be attacked.",
+        "Does not match the small-business software list, so that part contributes 0 of 15.",
+        "Total 37.4 out of 100."
       ],
-      "summary": "Headline from The Hacker News: Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites. This is a news item from a third party. It is not a finding on your network, and this project has not verified the article.",
-      "what_to_do": "If you use WordPress, read the article and ask whoever looks after your IT whether you need to patch or change a setting.",
+      "summary": "CVE-2026-163474 is a critical vulnerability in the affected software. Stormkit before 2026.09.28.1 contains a missing authentication vulnerability in handlerInboundWebhooks() that allows unauthenticated attackers to trigger deployments by sending unsigned Git provider webhooks. It does not match the small-business software list, so a typical shop or office may not run it.",
+      "what_to_do": "No urgent action unless you actually use the affected software. Keep the vendor's automatic updates turned on.",
       "summary_engine": "rules-v1",
       "references": [
         {
-          "label": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/stormkit-io/stormkit-io/blob/v2026.09.26.1/src/ce/api/app/apphandlers/handler_inbound_webhooks_github.go#L24-L40"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/stormkit-io/stormkit-io/blob/v2026.09.26.1/src/ce/api/app/apphandlers/services.go#L19-L20"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/stormkit-io/stormkit-io/commit/4225f906fca024cb9375ed9263d8854c67304d98"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/stormkit-io/stormkit-io/releases/tag/v2026.09.28.1"
+        },
+        {
+          "label": "disclosure@vulncheck.com",
+          "url": "https://github.com/stormkit-io/stormkit-io/security/advisories/GHSA-pv6p-wfvx-gcqx"
         }
       ],
       "version_ranges": [],
@@ -2557,6 +2520,45 @@
         {
           "label": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+        }
+      ],
+      "version_ranges": [],
+      "aliases": []
+    },
+    {
+      "id": "news-38d99e058ae2",
+      "kind": "news",
+      "cve_id": null,
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
+      "vendor": "",
+      "product": "",
+      "published": "2026-12-28T22:30:39+05:30",
+      "description": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
+      "source": "The Hacker News",
+      "cvss": null,
+      "severity": null,
+      "in_kev": false,
+      "epss": null,
+      "smb_matches": [],
+      "formula_id": "news-relevance-v1",
+      "score": 10.0,
+      "score_components": {
+        "smb": 0.0,
+        "urgency": 10.0
+      },
+      "reasons": [
+        "This is a news headline, so it does not use the CVE impact formula. Relevance is capped at 20.",
+        "Does not mention the small-business software list: 0 of 10.",
+        "Uses the urgency term '0-day': 10.0 of 10.",
+        "Total 10.0 out of 20 on the news scale."
+      ],
+      "summary": "Headline from The Hacker News: ⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More. This is a news item from a third party. It is not a finding on your network, and this project has not verified the article.",
+      "what_to_do": "Read it only if it names software you use. It did not match the small-business list.",
+      "summary_engine": "rules-v1",
+      "references": [
+        {
+          "label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html"
         }
       ],
       "version_ranges": [],
